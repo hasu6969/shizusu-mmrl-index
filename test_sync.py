@@ -1,6 +1,6 @@
 import unittest
 
-from sync import CHINESE, build, chinese
+from sync import CHINESE, build, chinese, chinese_feed
 
 
 def sample():
@@ -49,6 +49,18 @@ class FeedTests(unittest.TestCase):
         self.assertTrue(chinese("Android 天气工具"))
         self.assertFalse(chinese("Android tool"))
         self.assertFalse(chinese("音声を変更する"))
+
+    def test_chinese_feed_preserves_original_entries(self):
+        catalog = sample()
+        second = sample()["modules"][0]
+        second.update(id="test2", description="English only")
+        catalog["modules"].append(second)
+        full = build(catalog)
+        zh = chinese_feed(full)
+        self.assertEqual(len(full["modules"]), 2)
+        self.assertEqual(zh["modules"], [full["modules"][0]])
+        self.assertEqual(zh["metadata"], full["metadata"])
+        self.assertNotEqual(zh["id"], full["id"])
 
 
 if __name__ == "__main__":

@@ -4,13 +4,21 @@
 
 ## 在 MMRL 中使用
 
-打开「仓库」，点右上角的「＋」，输入下面的地址。如果输入栏已经显示 `https://`，从 `raw.githubusercontent.com` 开始填写即可。
+打开「仓库」，点右上角的「＋」。如果输入栏已经显示 `https://`，从 `raw.githubusercontent.com` 开始填写即可。
+
+**中文专区** 直接显示有中文简介的条目，适合日常浏览。
+
+```text
+https://raw.githubusercontent.com/hasu6969/shizusu-mmrl-index/main/zh/
+```
+
+**完整仓库** 同时提供中文和其他语言的条目，包含中文专区的全部内容。
 
 ```text
 https://raw.githubusercontent.com/hasu6969/shizusu-mmrl-index/main/
 ```
 
-同步后点开「ShizuSU 中文模块仓库」。目录保留原作者的中英文介绍，用「中文简介」分类标记含汉字且未检测到日文假名的简介。语言判断可能有误，英文条目没有自动翻译。
+也可以在「ShizuSU 中文模块仓库」里搜索 `category:中文简介`。目录保留原文，将含汉字且未检测到日文假名的简介标为「中文简介」。语言判断可能有误，英文条目没有自动翻译。
 
 ## 数据与限制
 
@@ -19,4 +27,4 @@ https://raw.githubusercontent.com/hasu6969/shizusu-mmrl-index/main/
 - 收录不代表适合当前设备。请在作者页面核对安卓版本、设备、架构、Root 框架以及安装要求。
 - GitHub Actions 每天计划在北京时间 11 点 23 分运行，支持在 Actions 页面手动触发。遇到异常链接、重复 ID、时间回退或条目大幅减少时构建会失败，保留上次成功的目录。
 
-在本机使用 Python 3.10 或更新版本运行 `python -m unittest -v` 和 `python sync.py` 即可复现。生成文件为 [json/modules.json](json/modules.json)。索引依据上游 [MIT 许可证](LICENSE) 分发，不改变各模块的授权条件。
+在本机使用 Python 3.10 或更新版本运行 `python -m unittest -v` 和 `python sync.py` 即可复现。生成文件为[完整索引](json/modules.json)和[中文索引](zh/json/modules.json)。索引依据上游 [MIT 许可证](LICENSE) 分发，不改变各模块的授权条件。

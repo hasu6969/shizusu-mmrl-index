@@ -11,6 +11,7 @@ UPSTREAM = "https://qianyumeng0228.github.io/ShizuSU-Modules/json/modules.json"
 SOURCE = "https://github.com/qianyumeng0228/ShizuSU-Modules"
 PROJECT = "https://github.com/hasu6969/shizusu-mmrl-index"
 OUTPUT = Path(__file__).parent / "json" / "modules.json"
+ZH_OUTPUT = OUTPUT.parents[1] / "zh" / "json" / "modules.json"
 LIMIT = 16 * 1024 * 1024
 CHINESE = "中文简介"
 CATEGORIES = {
@@ -119,6 +120,31 @@ def build(catalog):
     }
 
 
+def chinese_feed(feed):
+    rows = [m for m in feed["modules"] if CHINESE in m["categories"]]
+    return {
+        **feed,
+        "id": "shizusu-mmrl-zh",
+        "name": "ShizuSU 中文专区",
+        "description": f"只显示带中文简介的 {len(rows)} 条记录，已收录在完整仓库中。"
+                       "数据来源 ShizuSU-Modules。请核对机型与框架要求。",
+        "modules": rows,
+    }
+
+
+def write_index(path, feed):
+    if path.exists():
+        old = json.loads(path.read_text(encoding="utf-8"))
+        if (len(feed["modules"]) < 0.8 * len(old["modules"])
+                or feed["metadata"]["timestamp"] < old["metadata"]["timestamp"]):
+            raise ValueError("Significant shrinkage or older feed, keeping existing index")
+    data = json.dumps(feed, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(data, encoding="utf-8", newline="\n")
+    tmp.replace(path)
+
+
 def main():
     with urlopen(UPSTREAM, timeout=45) as response:
         if response.url != UPSTREAM:
@@ -129,18 +155,11 @@ def main():
     catalog = json.loads(raw)
     feed = build(catalog)
     count = len(feed["modules"])
-    if count < 100:
+    subset = chinese_feed(feed)
+    if count < 100 or not subset["modules"]:
         raise ValueError("Upstream appears incomplete")
-    if OUTPUT.exists():
-        old = json.loads(OUTPUT.read_text(encoding="utf-8"))
-        if (count < 0.8 * len(old["modules"])
-                or feed["metadata"]["timestamp"] < old["metadata"]["timestamp"]):
-            raise ValueError("Significant shrinkage or older feed, keeping existing index")
-    data = json.dumps(feed, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
-    OUTPUT.parent.mkdir(exist_ok=True)
-    tmp = OUTPUT.with_suffix(".tmp")
-    tmp.write_text(data, encoding="utf-8", newline="\n")
-    tmp.replace(OUTPUT)
+    write_index(OUTPUT, feed)
+    write_index(ZH_OUTPUT, subset)
     print(f"{len(catalog['modules'])} -> {count}. {feed['description']}")
 
 

@@ -29,7 +29,7 @@ jobs:
           python3 sync.py
       - name: 仅提交有变化的目录
         run: |
-          git add -- json/modules.json
+          git add -- json/modules.json zh/json/modules.json
           if git diff --cached --quiet; then
             echo "目录无变化"
             exit 0
