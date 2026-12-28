@@ -1,12 +1,12 @@
 {
   "id": "shizusu-mmrl-zh",
   "name": "ShizuSU 中文专区",
-  "description": "只显示带中文简介的 241 条记录，已收录在完整仓库中。数据来源 ShizuSU-Modules。请核对机型与框架要求。",
+  "description": "只显示带中文简介的 243 条记录，已收录在完整仓库中。数据来源 ShizuSU-Modules。请核对机型与框架要求。",
   "website": "https://github.com/hasu6969/shizusu-mmrl-index",
   "support": "https://github.com/hasu6969/shizusu-mmrl-index/issues",
   "metadata": {
     "version": 1,
-    "timestamp": 1798356893.775148
+    "timestamp": 1798447198.546031
   },
   "modules": [
     {
@@ -106,7 +106,7 @@
       "id": "adbhide_kernel",
       "name": "AdbHide-Kernel",
       "author": "SampleBlazkness",
-      "version": "v1.6.9",
+      "version": "v1.6.13",
       "versionCode": 0,
       "description": "对名单内应用隐藏 ADB 状态与 adbd 端口 | Hides ADB state and adbd ports from listed apps.",
       "categories": [
@@ -120,9 +120,9 @@
       "versions": [
         {
           "timestamp": 1798278350.0,
-          "version": "v1.6.9",
+          "version": "v1.6.13",
           "versionCode": 0,
-          "zipUrl": "https://github.com/SampleBlazkness/AdbHide-Kernel/releases/download/v1.6.9/AdbHide-v2.0.4-all-kmi.zip",
+          "zipUrl": "https://github.com/SampleBlazkness/AdbHide-Kernel/releases/download/v1.6.13/AdbHide-v2.0.21-all-kmi.zip",
           "size": 0
         }
       ],
@@ -824,7 +824,7 @@
           "size": 0
         }
       ],
-      "stars": 1191,
+      "stars": 1189,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -917,7 +917,7 @@
           "size": 0
         }
       ],
-      "stars": 35,
+      "stars": 36,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -1103,7 +1103,7 @@
           "size": 0
         }
       ],
-      "stars": 8,
+      "stars": 9,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1168,7 +1168,7 @@
           "size": 0
         }
       ],
-      "stars": 33,
+      "stars": 34,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1261,7 +1261,7 @@
           "size": 0
         }
       ],
-      "stars": 54,
+      "stars": 55,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -1323,7 +1323,7 @@
           "size": 0
         }
       ],
-      "stars": 18,
+      "stars": 17,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1354,7 +1354,7 @@
           "size": 0
         }
       ],
-      "stars": 2887,
+      "stars": 2886,
       "license": "CC-BY-SA-4.0",
       "arch": [
         "arm64-v8a"
@@ -1385,7 +1385,7 @@
           "size": 0
         }
       ],
-      "stars": 1,
+      "stars": 5,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1478,7 +1478,7 @@
           "size": 0
         }
       ],
-      "stars": 977,
+      "stars": 978,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1509,7 +1509,7 @@
           "size": 0
         }
       ],
-      "stars": 17,
+      "stars": 18,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1540,7 +1540,7 @@
           "size": 0
         }
       ],
-      "stars": 295,
+      "stars": 293,
       "license": "AGPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -2627,6 +2627,37 @@
       "homepage": "https://github.com/ShiomiMio/jp_weekday_module"
     },
     {
+      "id": "k50u_deep_custom",
+      "name": "K50U-Deep-Custom",
+      "author": "r3379722985-arch",
+      "version": "v4.1.1",
+      "versionCode": 0,
+      "description": "K50U 深度定制 · Redmi K50 Ultra (diting) HyperOS 终极整合开源套件：C11 控充恒温 + 4GB LZ4 ZRAM + VM/UFS + logd 精准降噪 + 零常驻 Doze + HyperLight 清透水晶预设",
+      "categories": [
+        "中文简介",
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/r3379722985-arch/K50U-Deep-Custom"
+      },
+      "versions": [
+        {
+          "timestamp": 1798375230.0,
+          "version": "v4.1.1",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/r3379722985-arch/K50U-Deep-Custom/releases/download/v4.1.1/K50U_Deep_Custom_v4.1.1_release.zip",
+          "size": 0
+        }
+      ],
+      "stars": 1,
+      "license": "SEE LICENSE FILE",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/r3379722985-arch/K50U-Deep-Custom"
+    },
+    {
       "id": "k50u_toolbox",
       "name": "K50U-Toolbox",
       "author": "r3379722985-arch",
@@ -2898,7 +2929,7 @@
           "size": 0
         }
       ],
-      "stars": 22,
+      "stars": 23,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3022,7 +3053,7 @@
           "size": 0
         }
       ],
-      "stars": 3,
+      "stars": 4,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3053,7 +3084,7 @@
           "size": 0
         }
       ],
-      "stars": 21,
+      "stars": 22,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -3180,7 +3211,7 @@
           "size": 0
         }
       ],
-      "stars": 84,
+      "stars": 83,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3211,7 +3242,7 @@
           "size": 0
         }
       ],
-      "stars": 691,
+      "stars": 692,
       "license": "GPL-3.0",
       "note": {
         "message": "元模块由 MetaManager 统一管理，不直接安装为 Magisk/KernelSU 模块"
@@ -3617,7 +3648,7 @@
           "size": 0
         }
       ],
-      "stars": 2014,
+      "stars": 2016,
       "license": "GPL-3.0",
       "note": {
         "message": "元模块由 MetaManager 统一管理，不直接安装为 Magisk/KernelSU 模块"
@@ -4218,7 +4249,7 @@
           "size": 0
         }
       ],
-      "stars": 1595,
+      "stars": 1620,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -4500,7 +4531,7 @@
           "size": 0
         }
       ],
-      "stars": 136,
+      "stars": 137,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -4531,7 +4562,7 @@
           "size": 0
         }
       ],
-      "stars": 196,
+      "stars": 209,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -4844,7 +4875,7 @@
           "size": 0
         }
       ],
-      "stars": 4831,
+      "stars": 4834,
       "license": "GPL-3.0",
       "note": {
         "message": "原 chiteroman/PlayIntegrityFork 随作者账号受限，改用活跃的 osm0sis fork"
@@ -5036,7 +5067,7 @@
           "size": 0
         }
       ],
-      "stars": 97,
+      "stars": 98,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -5194,7 +5225,7 @@
           "size": 0
         }
       ],
-      "stars": 160,
+      "stars": 161,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -5959,7 +5990,7 @@
           "size": 0
         }
       ],
-      "stars": 46,
+      "stars": 47,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -5990,7 +6021,7 @@
           "size": 0
         }
       ],
-      "stars": 239,
+      "stars": 240,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -6021,7 +6052,7 @@
           "size": 0
         }
       ],
-      "stars": 19,
+      "stars": 20,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -6120,7 +6151,7 @@
           "size": 0
         }
       ],
-      "stars": 20,
+      "stars": 21,
       "license": "AGPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -6151,7 +6182,7 @@
           "size": 0
         }
       ],
-      "stars": 57,
+      "stars": 59,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -6278,7 +6309,7 @@
           "size": 0
         }
       ],
-      "stars": 363,
+      "stars": 364,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -6557,7 +6588,7 @@
           "size": 0
         }
       ],
-      "stars": 23,
+      "stars": 22,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -7286,6 +7317,37 @@
       "homepage": "https://github.com/LinerFWZ/XperiaDFPS"
     },
     {
+      "id": "y700_5th_boost",
+      "name": "Y700-5th-Boost",
+      "author": "ttals141",
+      "version": "v2.0",
+      "versionCode": 0,
+      "description": "为联想拯救者 Y700 五代（TB323FU）GPU 解锁1200MHz 频率 + 温度墙后移（相当于去温控了）｜KernelSU / Magisk 模块",
+      "categories": [
+        "中文简介",
+        "性能"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/ttals141/Y700-5th-Boost"
+      },
+      "versions": [
+        {
+          "timestamp": 1798381960.0,
+          "version": "v2.0",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/ttals141/Y700-5th-Boost/releases/download/v2.0/Y700_5th_Boost_v2.0.zip",
+          "size": 0
+        }
+      ],
+      "stars": 3,
+      "license": "unknown",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/ttals141/Y700-5th-Boost"
+    },
+    {
       "id": "y700_cpuctl",
       "name": "y700-cpuctl",
       "author": "j4525wnm56-commits",
@@ -7503,7 +7565,7 @@
           "size": 0
         }
       ],
-      "stars": 2719,
+      "stars": 2718,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -7534,7 +7596,7 @@
           "size": 0
         }
       ],
-      "stars": 13708,
+      "stars": 13715,
       "license": "GPL-3.0",
       "note": {
         "message": "KernelSU/APatch 分支（活跃维护），对应手机模块 zygisk_lsposed"
@@ -7599,7 +7661,7 @@
           "size": 0
         }
       ],
-      "stars": 1083,
+      "stars": 1086,
       "license": "GPL-3.0",
       "note": {
         "message": "官方仓库已迁至 LSPosed 组织（原 Dr-TSNG/ZygiskNext）"
