@@ -1,12 +1,12 @@
 {
   "id": "shizusu-mmrl-index",
   "name": "ShizuSU 中文模块仓库",
-  "description": "含 243 条中文简介，可按分类筛选。数据来源 ShizuSU-Modules。中英文混合，刷入前请核对机型和框架。",
+  "description": "含 247 条中文简介，可按分类筛选。数据来源 ShizuSU-Modules。中英文混合，刷入前请核对机型和框架。",
   "website": "https://github.com/hasu6969/shizusu-mmrl-index",
   "support": "https://github.com/hasu6969/shizusu-mmrl-index/issues",
   "metadata": {
     "version": 1,
-    "timestamp": 1798532210.802004
+    "timestamp": 1798618982.232522
   },
   "modules": [
     {
@@ -380,7 +380,7 @@
           "size": 0
         }
       ],
-      "stars": 22,
+      "stars": 23,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -632,7 +632,7 @@
           "size": 0
         }
       ],
-      "stars": 164,
+      "stars": 165,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -694,7 +694,7 @@
           "size": 0
         }
       ],
-      "stars": 1630,
+      "stars": 1631,
       "license": "WTFPL",
       "note": {
         "message": "已迁移至 bindhosts 组织（原 backslashxx/bindhosts）"
@@ -948,7 +948,7 @@
           "size": 0
         }
       ],
-      "stars": 97,
+      "stars": 99,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -1261,7 +1261,7 @@
           "size": 0
         }
       ],
-      "stars": 58,
+      "stars": 61,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -1354,7 +1354,7 @@
           "size": 0
         }
       ],
-      "stars": 2886,
+      "stars": 2887,
       "license": "CC-BY-SA-4.0",
       "arch": [
         "arm64-v8a"
@@ -1381,11 +1381,11 @@
           "timestamp": 1798307046.0,
           "version": "v3.2.0",
           "versionCode": 0,
-          "zipUrl": "https://github.com/wangziyuan609-hub/cx_rootkit/releases/download/v3.2.0/cx_rootkit-v3.2.0-integrated.zip",
+          "zipUrl": "https://github.com/wangziyuan609-hub/cx_rootkit/releases/download/v3.2.0/Vector-v2.2-module.zip",
           "size": 0
         }
       ],
-      "stars": 14,
+      "stars": 25,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1478,7 +1478,7 @@
           "size": 0
         }
       ],
-      "stars": 981,
+      "stars": 983,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1899,6 +1899,37 @@
       "homepage": "https://github.com/JcChen1107/FamilyGuardHelper"
     },
     {
+      "id": "filehub",
+      "name": "FileHub",
+      "author": "Hugo-nineteen",
+      "version": "v0.3.7",
+      "versionCode": 0,
+      "description": "纯本地多应用聊天文件自动归档 KernelSU 守护进程（Rust + 原生离线 WebUI），微信/QQ 硬锁只读防误删，Telegram 安全直移，支持 AI 重命名与真·免重启热重载",
+      "categories": [
+        "中文简介",
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/Hugo-nineteen/FileHub"
+      },
+      "versions": [
+        {
+          "timestamp": 1798503208.0,
+          "version": "v0.3.7",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/Hugo-nineteen/FileHub/releases/download/v0.3.7/FileHub-v0.3.7-ksu.zip",
+          "size": 0
+        }
+      ],
+      "stars": 2,
+      "license": "MIT",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/Hugo-nineteen/FileHub"
+    },
+    {
       "id": "fjguard",
       "name": "FJGuard",
       "author": "mhjssg54188",
@@ -2187,6 +2218,37 @@
       "homepage": "https://github.com/zhangdunlong/groupguard-android"
     },
     {
+      "id": "haoyue_camouflage",
+      "name": "haoyue-camouflage",
+      "author": "IKUN-XRH",
+      "version": "v1.7.0",
+      "versionCode": 0,
+      "description": "皓月伪装 — 基于 Zygisk 的 Android 机型 / CPU / GPU 伪装 · IKUN",
+      "categories": [
+        "中文简介",
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/IKUN-XRH/haoyue-camouflage"
+      },
+      "versions": [
+        {
+          "timestamp": 1798613361.0,
+          "version": "v1.7.0",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/IKUN-XRH/haoyue-camouflage/releases/download/v1.7.0/haoyue-camouflage_IKUN_v1.7.0.zip",
+          "size": 0
+        }
+      ],
+      "stars": 0,
+      "license": "GPL-3.0",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/IKUN-XRH/haoyue-camouflage"
+    },
+    {
       "id": "harnessgeek",
       "name": "HarnessGeek",
       "author": "zephyr7030",
@@ -2210,7 +2272,7 @@
           "size": 0
         }
       ],
-      "stars": 4,
+      "stars": 5,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -2554,7 +2616,7 @@
           "size": 0
         }
       ],
-      "stars": 316,
+      "stars": 322,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -2774,7 +2836,7 @@
           "size": 0
         }
       ],
-      "stars": 12,
+      "stars": 13,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -2937,6 +2999,37 @@
       "homepage": "https://github.com/homjson/ksu-system-webview-enforcer"
     },
     {
+      "id": "kyf42_zhcn_module",
+      "name": "KYF42-zhcn-module",
+      "author": "VHENSS",
+      "version": "v1-enhanced",
+      "versionCode": 0,
+      "description": "KYF42 中文 V1 四层 Magisk 模块（汉化/精简/APN/壁纸动画）；非官方，不含系统/root 镜像、固件、EDL 备份或第三方桌面",
+      "categories": [
+        "中文简介",
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/VHENSS/KYF42-zhcn-module"
+      },
+      "versions": [
+        {
+          "timestamp": 1798611870.0,
+          "version": "v1-enhanced",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/VHENSS/KYF42-zhcn-module/releases/download/v1-enhanced/KYF42-zhcn-V1-full-35garaho-module.zip",
+          "size": 0
+        }
+      ],
+      "stars": 0,
+      "license": "SEE LICENSE FILE",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/VHENSS/KYF42-zhcn-module"
+    },
+    {
       "id": "lgv60_timelm_mods",
       "name": "lgv60-timelm-mods",
       "author": "Moming23333",
@@ -3053,7 +3146,7 @@
           "size": 0
         }
       ],
-      "stars": 6,
+      "stars": 8,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3648,7 +3741,7 @@
           "size": 0
         }
       ],
-      "stars": 2019,
+      "stars": 2022,
       "license": "GPL-3.0",
       "note": {
         "message": "元模块由 MetaManager 统一管理，不直接安装为 Magisk/KernelSU 模块"
@@ -3662,7 +3755,7 @@
       "id": "miappxspace_magisk",
       "name": "MiAppXSpace-Magisk",
       "author": "L0NE-6",
-      "version": "v1.3.2",
+      "version": "v1.3.3",
       "versionCode": 0,
       "description": "小米/澎湃 OS 系统级应用多开（libxposed API 102）· 最多 9 个分身 · 自定义分身名 · SDK 33-37（MIUI 14 / 澎湃 OS 1-4）",
       "categories": [
@@ -3675,14 +3768,14 @@
       },
       "versions": [
         {
-          "timestamp": 1798504551.0,
-          "version": "v1.3.2",
+          "timestamp": 1798596195.0,
+          "version": "v1.3.3",
           "versionCode": 0,
-          "zipUrl": "https://github.com/L0NE-6/MiAppXSpace-Magisk/releases/download/v1.3.2/MiAppXSpace-1.3.2.zip",
+          "zipUrl": "https://github.com/L0NE-6/MiAppXSpace-Magisk/releases/download/v1.3.3/MiAppXSpace-1.3.3.zip",
           "size": 0
         }
       ],
-      "stars": 2,
+      "stars": 3,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -4094,7 +4187,7 @@
           "size": 0
         }
       ],
-      "stars": 2065,
+      "stars": 2066,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -4249,7 +4342,7 @@
           "size": 0
         }
       ],
-      "stars": 1624,
+      "stars": 1628,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -4531,7 +4624,7 @@
           "size": 0
         }
       ],
-      "stars": 141,
+      "stars": 145,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -4562,7 +4655,7 @@
           "size": 0
         }
       ],
-      "stars": 222,
+      "stars": 228,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -4624,7 +4717,7 @@
           "size": 0
         }
       ],
-      "stars": 209,
+      "stars": 210,
       "license": "MIT",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -4875,7 +4968,7 @@
           "size": 0
         }
       ],
-      "stars": 4839,
+      "stars": 4843,
       "license": "GPL-3.0",
       "note": {
         "message": "原 chiteroman/PlayIntegrityFork 随作者账号受限，改用活跃的 osm0sis fork"
@@ -5033,7 +5126,7 @@
           "size": 0
         }
       ],
-      "stars": 9,
+      "stars": 10,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -5132,7 +5225,7 @@
           "size": 0
         }
       ],
-      "stars": 16,
+      "stars": 17,
       "license": "SEE LICENSE FILE",
       "arch": [
         "arm64-v8a"
@@ -5318,7 +5411,7 @@
           "size": 0
         }
       ],
-      "stars": 50,
+      "stars": 51,
       "license": "SEE LICENSE FILE",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（NOASSERTION），使用需自行评估风险"
@@ -5516,7 +5609,7 @@
           "size": 0
         }
       ],
-      "stars": 160,
+      "stars": 161,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -6309,7 +6402,7 @@
           "size": 0
         }
       ],
-      "stars": 366,
+      "stars": 369,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -6526,7 +6619,7 @@
           "size": 0
         }
       ],
-      "stars": 6583,
+      "stars": 6586,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -7402,7 +7495,7 @@
           "size": 0
         }
       ],
-      "stars": 7,
+      "stars": 9,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -7411,6 +7504,37 @@
         "arm64-v8a"
       ],
       "homepage": "https://github.com/aweiyry/y700_thermal_boost"
+    },
+    {
+      "id": "y900_hyperos4_fix",
+      "name": "Y900-HyperOS4-Fix",
+      "author": "guiying942",
+      "version": "v3.10",
+      "versionCode": 0,
+      "description": "Y900 13（TB522FU）澎湃 4 移植版综合修复模块：亮度/横屏/HDR/杜比/66W 快充/合盖待机优化",
+      "categories": [
+        "中文简介",
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/guiying942/Y900-HyperOS4-Fix"
+      },
+      "versions": [
+        {
+          "timestamp": 1798468463.0,
+          "version": "v3.10",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/guiying942/Y900-HyperOS4-Fix/releases/download/v3.10/Y900_HyperOS4_Fix_v3.10_SukiSU_Nova.zip",
+          "size": 0
+        }
+      ],
+      "stars": 0,
+      "license": "MIT",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/guiying942/Y900-HyperOS4-Fix"
     },
     {
       "id": "YH_YC",
@@ -7565,7 +7689,7 @@
           "size": 0
         }
       ],
-      "stars": 2720,
+      "stars": 2724,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -7596,7 +7720,7 @@
           "size": 0
         }
       ],
-      "stars": 13715,
+      "stars": 13719,
       "license": "GPL-3.0",
       "note": {
         "message": "KernelSU/APatch 分支（活跃维护），对应手机模块 zygisk_lsposed"
@@ -7661,7 +7785,7 @@
           "size": 0
         }
       ],
-      "stars": 1084,
+      "stars": 1087,
       "license": "GPL-3.0",
       "note": {
         "message": "官方仓库已迁至 LSPosed 组织（原 Dr-TSNG/ZygiskNext）"
@@ -8459,7 +8583,7 @@
           "size": 0
         }
       ],
-      "stars": 436,
+      "stars": 437,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -8519,7 +8643,7 @@
           "size": 0
         }
       ],
-      "stars": 1682,
+      "stars": 1684,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -9110,7 +9234,7 @@
           "size": 0
         }
       ],
-      "stars": 6,
+      "stars": 7,
       "license": "SEE LICENSE FILE",
       "arch": [
         "arm64-v8a"
@@ -9422,6 +9546,36 @@
         "arm64-v8a"
       ],
       "homepage": "https://github.com/mirsella/aod-battery-saver-override"
+    },
+    {
+      "id": "aosp_aod_enabler",
+      "name": "AOSP-AOD-Enabler",
+      "author": "febri842",
+      "version": "AOD-Enabler-For-AOSP-v1.0",
+      "versionCode": 0,
+      "description": "Turns On AOD on AOSP Based devices!",
+      "categories": [
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/febri842/AOSP-AOD-Enabler"
+      },
+      "versions": [
+        {
+          "timestamp": 1798577781.0,
+          "version": "AOD-Enabler-For-AOSP-v1.0",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/febri842/AOSP-AOD-Enabler/releases/download/AOD-Enabler-For-AOSP-v1.0/AOSP-AOD-Enabler-v1.0.zip",
+          "size": 0
+        }
+      ],
+      "stars": 1,
+      "license": "unknown",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/febri842/AOSP-AOD-Enabler"
     },
     {
       "id": "aot",
@@ -9968,7 +10122,7 @@
           "size": 0
         }
       ],
-      "stars": 358,
+      "stars": 359,
       "license": "AGPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -11378,7 +11532,7 @@
           "size": 0
         }
       ],
-      "stars": 2560,
+      "stars": 2561,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -11471,7 +11625,7 @@
           "size": 0
         }
       ],
-      "stars": 241,
+      "stars": 242,
       "license": "AGPL-3.0",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -12209,7 +12363,7 @@
           "size": 0
         }
       ],
-      "stars": 71,
+      "stars": 72,
       "license": "GPL-3.0",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -12928,6 +13082,36 @@
       "homepage": "https://github.com/LeanxModulostk/DalvikHyperthreading"
     },
     {
+      "id": "dash-essentials-rebase",
+      "name": "dash-essentials-rebase",
+      "author": "afrizal1211",
+      "version": "v1.18.11-dash",
+      "versionCode": 0,
+      "description": "",
+      "categories": [
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/afrizal1211/dash-essentials-rebase"
+      },
+      "versions": [
+        {
+          "timestamp": 1792595452.0,
+          "version": "v1.18.11-dash",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/afrizal1211/dash-essentials-rebase/releases/download/v1.18.11-dash/Dash-Essential-KernelSU-Next-Magisk-v1.18.11.zip",
+          "size": 0
+        }
+      ],
+      "stars": 0,
+      "license": "Apache-2.0",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/afrizal1211/dash-essentials-rebase"
+    },
+    {
       "id": "data_backup",
       "name": "Data backup creator",
       "author": "ziand",
@@ -12950,7 +13134,7 @@
           "size": 0
         }
       ],
-      "stars": 73,
+      "stars": 74,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -13133,7 +13317,7 @@
           "size": 0
         }
       ],
-      "stars": 110,
+      "stars": 111,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -13253,7 +13437,7 @@
           "size": 0
         }
       ],
-      "stars": 165,
+      "stars": 166,
       "license": "SEE LICENSE FILE",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（NOASSERTION），使用需自行评估风险"
@@ -13436,7 +13620,7 @@
           "size": 0
         }
       ],
-      "stars": 38,
+      "stars": 39,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -13847,7 +14031,7 @@
           "size": 0
         }
       ],
-      "stars": 81,
+      "stars": 83,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -13910,7 +14094,7 @@
           "size": 0
         }
       ],
-      "stars": 35,
+      "stars": 36,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -14044,6 +14228,36 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox"
     },
     {
+      "id": "duckads",
+      "name": "DuckAds",
+      "author": "Bouteillepleine",
+      "version": "v1.0.14",
+      "versionCode": 0,
+      "description": "Systemless ad blocking for Android: hosts engine with a WebUI, NoMount injection, SUSFS autobind, DoH/DoT bypass blocking",
+      "categories": [
+        "广告过滤"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/Bouteillepleine/DuckAds"
+      },
+      "versions": [
+        {
+          "timestamp": 1790503333.0,
+          "version": "v1.0.14",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/Bouteillepleine/DuckAds/releases/download/v1.0.14/DuckAds-v1.0.14.zip",
+          "size": 0
+        }
+      ],
+      "stars": 3,
+      "license": "GPL-3.0",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/Bouteillepleine/DuckAds"
+    },
+    {
       "id": "duckanalyticsbs",
       "name": "DuckAnalyticsBS",
       "author": "Bouteillepleine",
@@ -14075,6 +14289,66 @@
         "arm64-v8a"
       ],
       "homepage": "https://github.com/Bouteillepleine/DuckAnalyticsBS"
+    },
+    {
+      "id": "duckmock",
+      "name": "DuckMock",
+      "author": "Bouteillepleine",
+      "version": "v1.4.3",
+      "versionCode": 0,
+      "description": "Zygisk module that hides mock location from every app, with hooks only inside system_server. The manager doubles as a spoofer with a joystick and GPX routes.",
+      "categories": [
+        "隐私"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/Bouteillepleine/DuckMock"
+      },
+      "versions": [
+        {
+          "timestamp": 1790503971.0,
+          "version": "v1.4.3",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/Bouteillepleine/DuckMock/releases/download/v1.4.3/DuckMock-1.4.3-release.zip",
+          "size": 0
+        }
+      ],
+      "stars": 4,
+      "license": "GPL-3.0",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/Bouteillepleine/DuckMock"
+    },
+    {
+      "id": "dumbcat_guard",
+      "name": "dumbcat-guard",
+      "author": "ServalCandle",
+      "version": "v0.3.7",
+      "versionCode": 0,
+      "description": "Entirely AI-generated. Generic Magisk module: lock-screen ADB/USB guard, Cast Away (radio/network cut), local Material 3 panel (zh-Hant / en / fr-CA), optional X SIM spoof.",
+      "categories": [
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/ServalCandle/dumbcat-guard"
+      },
+      "versions": [
+        {
+          "timestamp": 1798497242.0,
+          "version": "v0.3.7",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/ServalCandle/dumbcat-guard/releases/download/v0.3.7/dumbcat-guard-v0.3.7.zip",
+          "size": 0
+        }
+      ],
+      "stars": 0,
+      "license": "Unlicense",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/ServalCandle/dumbcat-guard"
     },
     {
       "id": "duo_gsi_touch_boost",
@@ -14189,7 +14463,7 @@
           "size": 0
         }
       ],
-      "stars": 5,
+      "stars": 6,
       "license": "unknown",
       "arch": [
         "arm64-v8a"
@@ -14627,6 +14901,36 @@
         "arm64-v8a"
       ],
       "homepage": "https://github.com/shivrajtode/ExtraDim-NightLight-ReadingMode-Magisk"
+    },
+    {
+      "id": "exynos_volte_a14_a10",
+      "name": "exynos-volte-a14-a10",
+      "author": "imZendacrosx",
+      "version": "v1.3-a14",
+      "versionCode": 0,
+      "description": "Working VoLTE calling & BT TWS / Speaker audio fix for Samsung Exynos on Android 14+ (Tested on Galaxy A10 SM-A105F / crDroid 14 / Jio) — by zendacrosx & Antigravity",
+      "categories": [
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/imZendacrosx/exynos-volte-a14-a10"
+      },
+      "versions": [
+        {
+          "timestamp": 1798528469.0,
+          "version": "v1.3-a14",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/imZendacrosx/exynos-volte-a14-a10/releases/download/v1.3-a14/volte-exynos-magisk-v1.3-a14.zip",
+          "size": 0
+        }
+      ],
+      "stars": 0,
+      "license": "SEE LICENSE FILE",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/imZendacrosx/exynos-volte-a14-a10"
     },
     {
       "id": "ezme-dex-space",
@@ -15260,7 +15564,7 @@
           "size": 0
         }
       ],
-      "stars": 135,
+      "stars": 136,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -15949,7 +16253,7 @@
       "id": "gameunlocker",
       "name": "GameUnlocker",
       "author": "yadavnikhil03",
-      "version": "v2.3.0-beta.4",
+      "version": "v2.3.0-beta.5",
       "versionCode": 0,
       "description": "A Magisk/KSU module that unlocks 90 FPS and higher in BGMI, PUBG, and other games, delivering smoother gameplay even on low-end devices.",
       "categories": [
@@ -15961,14 +16265,14 @@
       },
       "versions": [
         {
-          "timestamp": 1798187232.0,
-          "version": "v2.3.0-beta.4",
+          "timestamp": 1798579305.0,
+          "version": "v2.3.0-beta.5",
           "versionCode": 0,
-          "zipUrl": "https://github.com/yadavnikhil03/GameUnlocker/releases/download/v2.3.0-beta.4/GameUnlocker_v2.3.0-beta.4.zip",
+          "zipUrl": "https://github.com/yadavnikhil03/GameUnlocker/releases/download/v2.3.0-beta.5/GameUnlocker_v2.3.0-beta.5.zip",
           "size": 0
         }
       ],
-      "stars": 54,
+      "stars": 55,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -17096,7 +17400,7 @@
           "size": 0
         }
       ],
-      "stars": 87,
+      "stars": 90,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -17470,6 +17774,36 @@
       "homepage": "https://github.com/Hengen42/hyperos-ui-skipper"
     },
     {
+      "id": "hyperunlockedpad",
+      "name": "HyperUnlockedPAD",
+      "author": "ylunyova2201-create",
+      "version": "HyperUnlockedPAD",
+      "versionCode": 0,
+      "description": "This is a hyper unlocker only for tablets, it does the same thing as the hyper unlocker, it includes an application, animation themes, system blurs and everything. ",
+      "categories": [
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/ylunyova2201-create/HyperUnlockedPAD"
+      },
+      "versions": [
+        {
+          "timestamp": 1798534944.0,
+          "version": "HyperUnlockedPAD",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/ylunyova2201-create/HyperUnlockedPAD/releases/download/HyperUnlockedPAD/HyperUnlocked_Pad_v5.9.zip",
+          "size": 0
+        }
+      ],
+      "stars": 2,
+      "license": "unknown",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/ylunyova2201-create/HyperUnlockedPAD"
+    },
+    {
       "id": "i2404_charge_boost",
       "name": "i2404-charge-boost",
       "author": "maloy20071008-cmd",
@@ -17493,7 +17827,7 @@
         }
       ],
       "stars": 1,
-      "license": "unknown",
+      "license": "MIT",
       "arch": [
         "arm64-v8a"
       ],
@@ -17552,7 +17886,7 @@
           "size": 0
         }
       ],
-      "stars": 18,
+      "stars": 19,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -17705,7 +18039,7 @@
           "size": 0
         }
       ],
-      "stars": 2987,
+      "stars": 2991,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -17924,7 +18258,7 @@
           "size": 0
         }
       ],
-      "stars": 18,
+      "stars": 19,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -18329,7 +18663,7 @@
           "size": 0
         }
       ],
-      "stars": 12,
+      "stars": 13,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -18395,7 +18729,7 @@
           "size": 0
         }
       ],
-      "stars": 22796,
+      "stars": 22848,
       "license": "GPL-3.0",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -18902,7 +19236,7 @@
           "size": 0
         }
       ],
-      "stars": 50,
+      "stars": 51,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -19183,6 +19517,36 @@
       "homepage": "https://github.com/741afb7/KPatch-Next-Module-EXP"
     },
     {
+      "id": "krisusfs",
+      "name": "KriSUSFS",
+      "author": "krilikd-factory",
+      "version": "V1",
+      "versionCode": 0,
+      "description": "👁 KriSUSFS — kernel-level root hiding for KernelSU through SUSFS. Install and forget: /data/adb, tmp, zygisk maps, bootconfig unlock tells, recovery and ROM traces hidden from the first boot. Stable K",
+      "categories": [
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/krilikd-factory/KriSUSFS"
+      },
+      "versions": [
+        {
+          "timestamp": 1798578995.0,
+          "version": "V1",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/krilikd-factory/KriSUSFS/releases/download/V1/KriSUSFS-V1.zip",
+          "size": 0
+        }
+      ],
+      "stars": 3,
+      "license": "GPL-3.0",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/krilikd-factory/KriSUSFS"
+    },
+    {
       "id": "krizygisk",
       "name": "KriZygisk",
       "author": "krilikd-factory",
@@ -19205,7 +19569,7 @@
           "size": 0
         }
       ],
-      "stars": 18,
+      "stars": 20,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -20006,7 +20370,7 @@
           "size": 0
         }
       ],
-      "stars": 56,
+      "stars": 57,
       "license": "SEE LICENSE FILE",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（NOASSERTION），使用需自行评估风险"
@@ -20105,7 +20469,7 @@
           "size": 0
         }
       ],
-      "stars": 2,
+      "stars": 1,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -20261,7 +20625,7 @@
           "size": 0
         }
       ],
-      "stars": 26482,
+      "stars": 26518,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -20327,7 +20691,7 @@
           "size": 0
         }
       ],
-      "stars": 2664,
+      "stars": 2663,
       "license": "GPL-3.0",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -20609,7 +20973,7 @@
           "size": 0
         }
       ],
-      "stars": 65202,
+      "stars": 65226,
       "license": "GPL-3.0",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -21359,7 +21723,7 @@
           "size": 0
         }
       ],
-      "stars": 376,
+      "stars": 377,
       "license": "SEE LICENSE FILE",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -21521,7 +21885,7 @@
           "size": 0
         }
       ],
-      "stars": 5,
+      "stars": 6,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -21554,7 +21918,7 @@
           "size": 0
         }
       ],
-      "stars": 116,
+      "stars": 117,
       "license": "SEE LICENSE FILE",
       "arch": [
         "arm64-v8a"
@@ -21584,7 +21948,7 @@
           "size": 0
         }
       ],
-      "stars": 116,
+      "stars": 117,
       "license": "SEE LICENSE FILE",
       "arch": [
         "arm64-v8a"
@@ -21830,7 +22194,7 @@
           "size": 0
         }
       ],
-      "stars": 68,
+      "stars": 69,
       "license": "GPL-3.0",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -22139,7 +22503,7 @@
           "size": 0
         }
       ],
-      "stars": 189,
+      "stars": 190,
       "license": "GPL-3.0",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -22172,7 +22536,7 @@
           "size": 0
         }
       ],
-      "stars": 38,
+      "stars": 39,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -22729,6 +23093,36 @@
       "homepage": "https://github.com/Alita23333/myron-audio-control"
     },
     {
+      "id": "nameless_fonts_comics_sans_ms",
+      "name": "nameless-fonts-comics-sans-ms",
+      "author": "xaibxero",
+      "version": "v1.3.0",
+      "versionCode": 0,
+      "description": "Comic-style system font module for rooted Android 10+ (Magisk, KernelSU, APatch).",
+      "categories": [
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/xaibxero/nameless-fonts-comics-sans-ms"
+      },
+      "versions": [
+        {
+          "timestamp": 1798548228.0,
+          "version": "v1.3.0",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/xaibxero/nameless-fonts-comics-sans-ms/releases/download/v1.3.0/NamelessComic-v1.3.0.zip",
+          "size": 0
+        }
+      ],
+      "stars": 0,
+      "license": "OFL-1.1",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/xaibxero/nameless-fonts-comics-sans-ms"
+    },
+    {
       "id": "nano-ndk",
       "name": "nano-ndk",
       "author": "osm0sis",
@@ -22874,7 +23268,7 @@
           "size": 0
         }
       ],
-      "stars": 2771,
+      "stars": 2773,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -23432,7 +23826,7 @@
           "size": 0
         }
       ],
-      "stars": 905,
+      "stars": 915,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -23462,7 +23856,7 @@
           "size": 0
         }
       ],
-      "stars": 52,
+      "stars": 51,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -23954,7 +24348,7 @@
           "size": 0
         }
       ],
-      "stars": 639,
+      "stars": 644,
       "license": "GPL-3.0",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -24080,7 +24474,7 @@
           "size": 0
         }
       ],
-      "stars": 1242,
+      "stars": 1249,
       "license": "SEE LICENSE FILE",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（NOASSERTION），使用需自行评估风险"
@@ -24113,7 +24507,7 @@
           "size": 0
         }
       ],
-      "stars": 955,
+      "stars": 957,
       "license": "SEE LICENSE FILE",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（NOASSERTION），使用需自行评估风险"
@@ -24239,7 +24633,7 @@
           "size": 0
         }
       ],
-      "stars": 56,
+      "stars": 58,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -24343,7 +24737,7 @@
       "id": "oneplus15-165hz-ltpo",
       "name": "OnePlus15-165HZ-LTPO",
       "author": "mrFrok",
-      "version": "v1.8",
+      "version": "v2.0.0",
       "versionCode": 0,
       "description": "165 Hz with working LTPO for OnePlus 15 (OxygenOS 16) — Magisk/KernelSU module",
       "categories": [
@@ -24355,14 +24749,14 @@
       },
       "versions": [
         {
-          "timestamp": 1788097229.0,
-          "version": "v1.8",
+          "timestamp": 1798585707.0,
+          "version": "v2.0.0",
           "versionCode": 0,
-          "zipUrl": "https://github.com/mrFrok/OnePlus15-165HZ-LTPO/releases/download/v1.8/OnePlus15-165HZ-LTPO.zip",
+          "zipUrl": "https://github.com/mrFrok/OnePlus15-165HZ-LTPO/releases/download/v2.0.0/OnePlus15-165HZ-LTPO.zip",
           "size": 0
         }
       ],
-      "stars": 5,
+      "stars": 6,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -24545,7 +24939,7 @@
           "size": 0
         }
       ],
-      "stars": 469,
+      "stars": 468,
       "license": "AGPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -24728,7 +25122,7 @@
           "size": 0
         }
       ],
-      "stars": 181,
+      "stars": 182,
       "license": "AGPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -24799,7 +25193,7 @@
       "id": "op15charge",
       "name": "OP15Charge",
       "author": "mingzun09",
-      "version": "v1.0.1",
+      "version": "v1.3.0",
       "versionCode": 0,
       "description": "Standalone 120W UFCS/PPS CV charging, velocity-PI thermal closed-loop, reversible cvchg.ko & ColorOS 17 WebUI for OnePlus 15 (SM8850)",
       "categories": [
@@ -24811,10 +25205,10 @@
       },
       "versions": [
         {
-          "timestamp": 1798400757.0,
-          "version": "v1.0.1",
+          "timestamp": 1798559232.0,
+          "version": "v1.3.0",
           "versionCode": 0,
-          "zipUrl": "https://github.com/mingzun09/OP15Charge/releases/download/v1.0.1/OP15Charge_v1.0.1_source.zip",
+          "zipUrl": "https://github.com/mingzun09/OP15Charge/releases/download/v1.3.0/OP15Charge_v1.3.0_source.zip",
           "size": 0
         }
       ],
@@ -24848,7 +25242,7 @@
           "size": 0
         }
       ],
-      "stars": 17,
+      "stars": 18,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -25385,6 +25779,36 @@
         "arm64-v8a"
       ],
       "homepage": "https://github.com/Rama-X2/performance-booster-miyabi-core"
+    },
+    {
+      "id": "persian_emoji",
+      "name": "Persian_Emoji",
+      "author": "BS1388",
+      "version": "v5.2",
+      "versionCode": 0,
+      "description": "Persian Emoji 🦁🌞",
+      "categories": [
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/BS1388/Persian_Emoji"
+      },
+      "versions": [
+        {
+          "timestamp": 1798564132.0,
+          "version": "v5.2",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/BS1388/Persian_Emoji/releases/download/v5.2/Persian_Emoji_v5.2.zip",
+          "size": 0
+        }
+      ],
+      "stars": 1,
+      "license": "GPL-3.0",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/BS1388/Persian_Emoji"
     },
     {
       "id": "petit_planet_mobile_fps_unlocker",
@@ -26027,7 +26451,7 @@
           "size": 0
         }
       ],
-      "stars": 3,
+      "stars": 4,
       "license": "unknown",
       "arch": [
         "arm64-v8a"
@@ -26150,7 +26574,7 @@
           "size": 0
         }
       ],
-      "stars": 2447,
+      "stars": 2446,
       "license": "GPL-3.0",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -26214,7 +26638,7 @@
         }
       ],
       "stars": 25,
-      "license": "GPL-3.0",
+      "license": "SEE LICENSE FILE",
       "arch": [
         "arm64-v8a"
       ],
@@ -26276,7 +26700,7 @@
           "size": 0
         }
       ],
-      "stars": 13,
+      "stars": 14,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -26369,7 +26793,7 @@
           "size": 0
         }
       ],
-      "stars": 4383,
+      "stars": 4391,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -27205,6 +27629,36 @@
       "homepage": "https://github.com/omi4real/Realme-Narzo-30A-RMX3171-keepQASSA-Unofficial"
     },
     {
+      "id": "reardisplayfix",
+      "name": "RearDisplayFix",
+      "author": "DjomlaR",
+      "version": "v1.1.6",
+      "versionCode": 0,
+      "description": "Automatically re-enables rear display when main screen turns off, fixing instances like Game turbo turning it off after running optimized apps.",
+      "categories": [
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/DjomlaR/RearDisplayFix"
+      },
+      "versions": [
+        {
+          "timestamp": 1775681910.0,
+          "version": "v1.1.6",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/DjomlaR/RearDisplayFix/releases/download/v1.0.1/RearDisplayFix-v1.0.1.zip",
+          "size": 0
+        }
+      ],
+      "stars": 1,
+      "license": "unknown",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/DjomlaR/RearDisplayFix"
+    },
+    {
       "id": "redalpha-charge-control",
       "name": "redalpha-charge-control",
       "author": "raz123",
@@ -27599,7 +28053,7 @@
           "size": 0
         }
       ],
-      "stars": 35,
+      "stars": 37,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -27629,7 +28083,7 @@
           "size": 0
         }
       ],
-      "stars": 237,
+      "stars": 239,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -27809,7 +28263,7 @@
           "size": 0
         }
       ],
-      "stars": 4279,
+      "stars": 4280,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -27937,39 +28391,6 @@
       "homepage": "https://github.com/rapid4ik/RevancedMusic"
     },
     {
-      "id": "revancex",
-      "name": "revancex",
-      "author": "thunderkex",
-      "version": "auto-v1.1.0-2026.11.15-b180",
-      "versionCode": 0,
-      "description": "Modern, high-performance Rust patcher & orchestrator for ReVanced, Morphe. Magisk and KernelSU modules with WebUI and dynamic config.",
-      "categories": [
-        "性能"
-      ],
-      "track": {
-        "type": "ONLINE_ZIP",
-        "source": "https://github.com/thunderkex/revancex"
-      },
-      "versions": [
-        {
-          "timestamp": 1794709300.0,
-          "version": "auto-v1.1.0-2026.11.15-b180",
-          "versionCode": 0,
-          "zipUrl": "https://github.com/thunderkex/revancex/releases/download/auto-v1.1.0-2026.11.15-b180/revancex-bundle-core.zip",
-          "size": 0
-        }
-      ],
-      "stars": 406,
-      "license": "GPL-3.0",
-      "note": {
-        "message": "管理员背书收录：上游许可证未声明或不明确（NOASSERTION），使用需自行评估风险"
-      },
-      "arch": [
-        "arm64-v8a"
-      ],
-      "homepage": "https://github.com/thunderkex/revancex"
-    },
-    {
       "id": "rezygisk",
       "name": "ReZygisk",
       "author": "The",
@@ -27992,7 +28413,7 @@
           "size": 0
         }
       ],
-      "stars": 4266,
+      "stars": 4267,
       "license": "AGPL-3.0",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -28025,7 +28446,7 @@
           "size": 0
         }
       ],
-      "stars": 6,
+      "stars": 7,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -28378,7 +28799,7 @@
       "id": "rvb",
       "name": "rvb",
       "author": "nullcpy",
-      "version": "260782",
+      "version": "260787",
       "versionCode": 0,
       "description": "Automatically builds APKs and Magisk/KernelSU Modules with ReVanced, Revanced Extended, MorpheApp, RVX Morphed and Revanced Advanced patches whenever new patches are released. Updating 24/7...",
       "categories": [
@@ -28390,10 +28811,10 @@
       },
       "versions": [
         {
-          "timestamp": 1797592206.0,
-          "version": "260782",
+          "timestamp": 1797644304.0,
+          "version": "260787",
           "versionCode": 0,
-          "zipUrl": "https://github.com/nullcpy/rvb/releases/download/260781/reddit-morphe-module-v2026.40.0-arm64-v8a.zip",
+          "zipUrl": "https://github.com/nullcpy/rvb/releases/download/260787/truecaller-heval99-module-v26.49.9-arm64-v8a.zip",
           "size": 0
         }
       ],
@@ -28547,7 +28968,7 @@
           "size": 0
         }
       ],
-      "stars": 6356,
+      "stars": 6357,
       "license": "MIT",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -28946,7 +29367,7 @@
           "size": 0
         }
       ],
-      "stars": 78,
+      "stars": 79,
       "license": "SEE LICENSE FILE",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（NOASSERTION），使用需自行评估风险"
@@ -28972,7 +29393,7 @@
       },
       "versions": [
         {
-          "timestamp": 1798532210.802004,
+          "timestamp": 1798618982.232522,
           "version": "v1.0.0",
           "versionCode": 1,
           "zipUrl": "https://github.com/qianyumeng0228/ShizuSU-Modules/raw/main/private/shizu-test-20261007.zip",
@@ -29199,7 +29620,7 @@
           "size": 0
         }
       ],
-      "stars": 200,
+      "stars": 201,
       "license": "unknown",
       "arch": [
         "arm64-v8a"
@@ -29667,7 +30088,7 @@
           "size": 0
         }
       ],
-      "stars": 35,
+      "stars": 34,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -29697,7 +30118,7 @@
           "size": 0
         }
       ],
-      "stars": 907,
+      "stars": 908,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -29946,7 +30367,7 @@
           "size": 0
         }
       ],
-      "stars": 116,
+      "stars": 117,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -29976,7 +30397,7 @@
           "size": 0
         }
       ],
-      "stars": 340,
+      "stars": 339,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -30249,7 +30670,7 @@
           "size": 0
         }
       ],
-      "stars": 4538,
+      "stars": 4544,
       "license": "GPL-3.0",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -30372,7 +30793,7 @@
           "size": 0
         }
       ],
-      "stars": 171,
+      "stars": 170,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -30462,7 +30883,7 @@
           "size": 0
         }
       ],
-      "stars": 2891,
+      "stars": 2892,
       "license": "AGPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -30645,7 +31066,7 @@
           "size": 0
         }
       ],
-      "stars": 4,
+      "stars": 3,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -30705,7 +31126,7 @@
           "size": 0
         }
       ],
-      "stars": 277,
+      "stars": 279,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -31047,7 +31468,7 @@
           "size": 0
         }
       ],
-      "stars": 163,
+      "stars": 164,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -31110,7 +31531,7 @@
           "size": 0
         }
       ],
-      "stars": 2938,
+      "stars": 2942,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -31140,7 +31561,7 @@
           "size": 0
         }
       ],
-      "stars": 2163,
+      "stars": 2165,
       "license": "GPL-3.0",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -31701,7 +32122,7 @@
           "size": 0
         }
       ],
-      "stars": 1430,
+      "stars": 1431,
       "license": "GPL-3.0",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -31734,7 +32155,7 @@
           "size": 0
         }
       ],
-      "stars": 3611,
+      "stars": 3614,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -31794,7 +32215,7 @@
           "size": 0
         }
       ],
-      "stars": 1656,
+      "stars": 1658,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -32724,7 +33145,7 @@
           "size": 0
         }
       ],
-      "stars": 13715,
+      "stars": 13719,
       "license": "GPL-3.0",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -33096,7 +33517,7 @@
           "size": 0
         }
       ],
-      "stars": 760,
+      "stars": 762,
       "license": "SEE LICENSE FILE",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（NOASSERTION），使用需自行评估风险"
@@ -33129,7 +33550,7 @@
           "size": 0
         }
       ],
-      "stars": 109,
+      "stars": 110,
       "license": "SEE LICENSE FILE",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -33354,6 +33775,36 @@
         "arm64-v8a"
       ],
       "homepage": "https://github.com/YuleBest/workbuddy2api-magisk"
+    },
+    {
+      "id": "workbuddy2api_panel_magisk_2",
+      "name": "workbuddy2api-panel-magisk",
+      "author": "Jordon114514",
+      "version": "v1.0.0",
+      "versionCode": 0,
+      "description": "WorkBuddy2API Panel for Magisk - Magisk/KernelSU module that runs workbuddy2api-panel on Android",
+      "categories": [
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/Jordon114514/workbuddy2api-panel-magisk"
+      },
+      "versions": [
+        {
+          "timestamp": 1798608715.0,
+          "version": "v1.0.0",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/Jordon114514/workbuddy2api-panel-magisk/releases/download/v1.0.0/workbuddy2api-panel-magisk-v1.0.0.zip",
+          "size": 0
+        }
+      ],
+      "stars": 0,
+      "license": "AGPL-3.0",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/Jordon114514/workbuddy2api-panel-magisk"
     },
     {
       "id": "wpctl",
@@ -33627,7 +34078,7 @@
           "size": 0
         }
       ],
-      "stars": 9,
+      "stars": 10,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -33890,7 +34341,7 @@
       "id": "yaap_op12_susfs",
       "name": "YAAP-OP12-SUSFS",
       "author": "juanmacasado",
-      "version": "v0.3.3",
+      "version": "v0.3.5",
       "versionCode": 0,
       "description": "Hides root mounts from apps on the OnePlus 12 (waffle) with YAAP: KernelSU Next module with SUSFS built for each kernel, kept across system updates",
       "categories": [
@@ -33902,10 +34353,10 @@
       },
       "versions": [
         {
-          "timestamp": 1798142550.0,
-          "version": "v0.3.3",
+          "timestamp": 1798585359.0,
+          "version": "v0.3.5",
           "versionCode": 0,
-          "zipUrl": "https://github.com/juanmacasado/YAAP-OP12-SUSFS/releases/download/v0.3.3/YAAP-OP12-SUSFS-v0.3.3.zip",
+          "zipUrl": "https://github.com/juanmacasado/YAAP-OP12-SUSFS/releases/download/v0.3.5/OnePlus-12-YAAP-SUSFS-v0.3.5.zip",
           "size": 0
         }
       ],
@@ -34002,7 +34453,7 @@
           "size": 0
         }
       ],
-      "stars": 728,
+      "stars": 729,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -34128,7 +34579,7 @@
           "size": 0
         }
       ],
-      "stars": 241,
+      "stars": 245,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -34158,7 +34609,7 @@
           "size": 0
         }
       ],
-      "stars": 2012,
+      "stars": 2016,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -34251,7 +34702,7 @@
           "size": 0
         }
       ],
-      "stars": 11,
+      "stars": 12,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -34341,7 +34792,7 @@
           "size": 0
         }
       ],
-      "stars": 316,
+      "stars": 317,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -34371,12 +34822,42 @@
           "size": 0
         }
       ],
-      "stars": 152,
+      "stars": 153,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
       ],
       "homepage": "https://github.com/Enginex0/zeromount"
+    },
+    {
+      "id": "zerotier_magisk",
+      "name": "zerotier-magisk",
+      "author": "eventlOwOp",
+      "version": "v1.14.2-2",
+      "versionCode": 0,
+      "description": "ZeroTier for magisk ✅ App controller ✅",
+      "categories": [
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/eventlOwOp/zerotier-magisk"
+      },
+      "versions": [
+        {
+          "timestamp": 1744351021.0,
+          "version": "v1.14.2-2",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/eventlOwOp/zerotier-magisk/releases/download/v1.14.2-2/app-f55e880.zip",
+          "size": 0
+        }
+      ],
+      "stars": 155,
+      "license": "GPL-3.0",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/eventlOwOp/zerotier-magisk"
     },
     {
       "id": "zerotier_root_ksu",
@@ -34560,7 +35041,7 @@
           "size": 0
         }
       ],
-      "stars": 142,
+      "stars": 144,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -34833,7 +35314,7 @@
           "size": 0
         }
       ],
-      "stars": 36,
+      "stars": 37,
       "license": "GPL-3.0-or-later",
       "arch": [
         "arm64-v8a"
@@ -34923,7 +35404,7 @@
           "size": 0
         }
       ],
-      "stars": 11866,
+      "stars": 11913,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -34956,7 +35437,7 @@
           "size": 0
         }
       ],
-      "stars": 142,
+      "stars": 144,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"

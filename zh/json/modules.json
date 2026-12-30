@@ -1,12 +1,12 @@
 {
   "id": "shizusu-mmrl-zh",
   "name": "ShizuSU 中文专区",
-  "description": "只显示带中文简介的 243 条记录，已收录在完整仓库中。数据来源 ShizuSU-Modules。请核对机型与框架要求。",
+  "description": "只显示带中文简介的 247 条记录，已收录在完整仓库中。数据来源 ShizuSU-Modules。请核对机型与框架要求。",
   "website": "https://github.com/hasu6969/shizusu-mmrl-index",
   "support": "https://github.com/hasu6969/shizusu-mmrl-index/issues",
   "metadata": {
     "version": 1,
-    "timestamp": 1798532210.802004
+    "timestamp": 1798618982.232522
   },
   "modules": [
     {
@@ -380,7 +380,7 @@
           "size": 0
         }
       ],
-      "stars": 22,
+      "stars": 23,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -632,7 +632,7 @@
           "size": 0
         }
       ],
-      "stars": 164,
+      "stars": 165,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -694,7 +694,7 @@
           "size": 0
         }
       ],
-      "stars": 1630,
+      "stars": 1631,
       "license": "WTFPL",
       "note": {
         "message": "已迁移至 bindhosts 组织（原 backslashxx/bindhosts）"
@@ -948,7 +948,7 @@
           "size": 0
         }
       ],
-      "stars": 97,
+      "stars": 99,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -1261,7 +1261,7 @@
           "size": 0
         }
       ],
-      "stars": 58,
+      "stars": 61,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -1354,7 +1354,7 @@
           "size": 0
         }
       ],
-      "stars": 2886,
+      "stars": 2887,
       "license": "CC-BY-SA-4.0",
       "arch": [
         "arm64-v8a"
@@ -1381,11 +1381,11 @@
           "timestamp": 1798307046.0,
           "version": "v3.2.0",
           "versionCode": 0,
-          "zipUrl": "https://github.com/wangziyuan609-hub/cx_rootkit/releases/download/v3.2.0/cx_rootkit-v3.2.0-integrated.zip",
+          "zipUrl": "https://github.com/wangziyuan609-hub/cx_rootkit/releases/download/v3.2.0/Vector-v2.2-module.zip",
           "size": 0
         }
       ],
-      "stars": 14,
+      "stars": 25,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1478,7 +1478,7 @@
           "size": 0
         }
       ],
-      "stars": 981,
+      "stars": 983,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1899,6 +1899,37 @@
       "homepage": "https://github.com/JcChen1107/FamilyGuardHelper"
     },
     {
+      "id": "filehub",
+      "name": "FileHub",
+      "author": "Hugo-nineteen",
+      "version": "v0.3.7",
+      "versionCode": 0,
+      "description": "纯本地多应用聊天文件自动归档 KernelSU 守护进程（Rust + 原生离线 WebUI），微信/QQ 硬锁只读防误删，Telegram 安全直移，支持 AI 重命名与真·免重启热重载",
+      "categories": [
+        "中文简介",
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/Hugo-nineteen/FileHub"
+      },
+      "versions": [
+        {
+          "timestamp": 1798503208.0,
+          "version": "v0.3.7",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/Hugo-nineteen/FileHub/releases/download/v0.3.7/FileHub-v0.3.7-ksu.zip",
+          "size": 0
+        }
+      ],
+      "stars": 2,
+      "license": "MIT",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/Hugo-nineteen/FileHub"
+    },
+    {
       "id": "fjguard",
       "name": "FJGuard",
       "author": "mhjssg54188",
@@ -2187,6 +2218,37 @@
       "homepage": "https://github.com/zhangdunlong/groupguard-android"
     },
     {
+      "id": "haoyue_camouflage",
+      "name": "haoyue-camouflage",
+      "author": "IKUN-XRH",
+      "version": "v1.7.0",
+      "versionCode": 0,
+      "description": "皓月伪装 — 基于 Zygisk 的 Android 机型 / CPU / GPU 伪装 · IKUN",
+      "categories": [
+        "中文简介",
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/IKUN-XRH/haoyue-camouflage"
+      },
+      "versions": [
+        {
+          "timestamp": 1798613361.0,
+          "version": "v1.7.0",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/IKUN-XRH/haoyue-camouflage/releases/download/v1.7.0/haoyue-camouflage_IKUN_v1.7.0.zip",
+          "size": 0
+        }
+      ],
+      "stars": 0,
+      "license": "GPL-3.0",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/IKUN-XRH/haoyue-camouflage"
+    },
+    {
       "id": "harnessgeek",
       "name": "HarnessGeek",
       "author": "zephyr7030",
@@ -2210,7 +2272,7 @@
           "size": 0
         }
       ],
-      "stars": 4,
+      "stars": 5,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -2554,7 +2616,7 @@
           "size": 0
         }
       ],
-      "stars": 316,
+      "stars": 322,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -2774,7 +2836,7 @@
           "size": 0
         }
       ],
-      "stars": 12,
+      "stars": 13,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -2937,6 +2999,37 @@
       "homepage": "https://github.com/homjson/ksu-system-webview-enforcer"
     },
     {
+      "id": "kyf42_zhcn_module",
+      "name": "KYF42-zhcn-module",
+      "author": "VHENSS",
+      "version": "v1-enhanced",
+      "versionCode": 0,
+      "description": "KYF42 中文 V1 四层 Magisk 模块（汉化/精简/APN/壁纸动画）；非官方，不含系统/root 镜像、固件、EDL 备份或第三方桌面",
+      "categories": [
+        "中文简介",
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/VHENSS/KYF42-zhcn-module"
+      },
+      "versions": [
+        {
+          "timestamp": 1798611870.0,
+          "version": "v1-enhanced",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/VHENSS/KYF42-zhcn-module/releases/download/v1-enhanced/KYF42-zhcn-V1-full-35garaho-module.zip",
+          "size": 0
+        }
+      ],
+      "stars": 0,
+      "license": "SEE LICENSE FILE",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/VHENSS/KYF42-zhcn-module"
+    },
+    {
       "id": "lgv60_timelm_mods",
       "name": "lgv60-timelm-mods",
       "author": "Moming23333",
@@ -3053,7 +3146,7 @@
           "size": 0
         }
       ],
-      "stars": 6,
+      "stars": 8,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3648,7 +3741,7 @@
           "size": 0
         }
       ],
-      "stars": 2019,
+      "stars": 2022,
       "license": "GPL-3.0",
       "note": {
         "message": "元模块由 MetaManager 统一管理，不直接安装为 Magisk/KernelSU 模块"
@@ -3662,7 +3755,7 @@
       "id": "miappxspace_magisk",
       "name": "MiAppXSpace-Magisk",
       "author": "L0NE-6",
-      "version": "v1.3.2",
+      "version": "v1.3.3",
       "versionCode": 0,
       "description": "小米/澎湃 OS 系统级应用多开（libxposed API 102）· 最多 9 个分身 · 自定义分身名 · SDK 33-37（MIUI 14 / 澎湃 OS 1-4）",
       "categories": [
@@ -3675,14 +3768,14 @@
       },
       "versions": [
         {
-          "timestamp": 1798504551.0,
-          "version": "v1.3.2",
+          "timestamp": 1798596195.0,
+          "version": "v1.3.3",
           "versionCode": 0,
-          "zipUrl": "https://github.com/L0NE-6/MiAppXSpace-Magisk/releases/download/v1.3.2/MiAppXSpace-1.3.2.zip",
+          "zipUrl": "https://github.com/L0NE-6/MiAppXSpace-Magisk/releases/download/v1.3.3/MiAppXSpace-1.3.3.zip",
           "size": 0
         }
       ],
-      "stars": 2,
+      "stars": 3,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -4094,7 +4187,7 @@
           "size": 0
         }
       ],
-      "stars": 2065,
+      "stars": 2066,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -4249,7 +4342,7 @@
           "size": 0
         }
       ],
-      "stars": 1624,
+      "stars": 1628,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -4531,7 +4624,7 @@
           "size": 0
         }
       ],
-      "stars": 141,
+      "stars": 145,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -4562,7 +4655,7 @@
           "size": 0
         }
       ],
-      "stars": 222,
+      "stars": 228,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -4624,7 +4717,7 @@
           "size": 0
         }
       ],
-      "stars": 209,
+      "stars": 210,
       "license": "MIT",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -4875,7 +4968,7 @@
           "size": 0
         }
       ],
-      "stars": 4839,
+      "stars": 4843,
       "license": "GPL-3.0",
       "note": {
         "message": "原 chiteroman/PlayIntegrityFork 随作者账号受限，改用活跃的 osm0sis fork"
@@ -5033,7 +5126,7 @@
           "size": 0
         }
       ],
-      "stars": 9,
+      "stars": 10,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -5132,7 +5225,7 @@
           "size": 0
         }
       ],
-      "stars": 16,
+      "stars": 17,
       "license": "SEE LICENSE FILE",
       "arch": [
         "arm64-v8a"
@@ -5318,7 +5411,7 @@
           "size": 0
         }
       ],
-      "stars": 50,
+      "stars": 51,
       "license": "SEE LICENSE FILE",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（NOASSERTION），使用需自行评估风险"
@@ -5516,7 +5609,7 @@
           "size": 0
         }
       ],
-      "stars": 160,
+      "stars": 161,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -6309,7 +6402,7 @@
           "size": 0
         }
       ],
-      "stars": 366,
+      "stars": 369,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -6526,7 +6619,7 @@
           "size": 0
         }
       ],
-      "stars": 6583,
+      "stars": 6586,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -7402,7 +7495,7 @@
           "size": 0
         }
       ],
-      "stars": 7,
+      "stars": 9,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -7411,6 +7504,37 @@
         "arm64-v8a"
       ],
       "homepage": "https://github.com/aweiyry/y700_thermal_boost"
+    },
+    {
+      "id": "y900_hyperos4_fix",
+      "name": "Y900-HyperOS4-Fix",
+      "author": "guiying942",
+      "version": "v3.10",
+      "versionCode": 0,
+      "description": "Y900 13（TB522FU）澎湃 4 移植版综合修复模块：亮度/横屏/HDR/杜比/66W 快充/合盖待机优化",
+      "categories": [
+        "中文简介",
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/guiying942/Y900-HyperOS4-Fix"
+      },
+      "versions": [
+        {
+          "timestamp": 1798468463.0,
+          "version": "v3.10",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/guiying942/Y900-HyperOS4-Fix/releases/download/v3.10/Y900_HyperOS4_Fix_v3.10_SukiSU_Nova.zip",
+          "size": 0
+        }
+      ],
+      "stars": 0,
+      "license": "MIT",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/guiying942/Y900-HyperOS4-Fix"
     },
     {
       "id": "YH_YC",
@@ -7565,7 +7689,7 @@
           "size": 0
         }
       ],
-      "stars": 2720,
+      "stars": 2724,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -7596,7 +7720,7 @@
           "size": 0
         }
       ],
-      "stars": 13715,
+      "stars": 13719,
       "license": "GPL-3.0",
       "note": {
         "message": "KernelSU/APatch 分支（活跃维护），对应手机模块 zygisk_lsposed"
@@ -7661,7 +7785,7 @@
           "size": 0
         }
       ],
-      "stars": 1084,
+      "stars": 1087,
       "license": "GPL-3.0",
       "note": {
         "message": "官方仓库已迁至 LSPosed 组织（原 Dr-TSNG/ZygiskNext）"
