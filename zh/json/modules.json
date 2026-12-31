@@ -1,12 +1,12 @@
 {
   "id": "shizusu-mmrl-zh",
   "name": "ShizuSU 中文专区",
-  "description": "只显示带中文简介的 247 条记录，已收录在完整仓库中。数据来源 ShizuSU-Modules。请核对机型与框架要求。",
+  "description": "只显示带中文简介的 251 条记录，已收录在完整仓库中。数据来源 ShizuSU-Modules。请核对机型与框架要求。",
   "website": "https://github.com/hasu6969/shizusu-mmrl-index",
   "support": "https://github.com/hasu6969/shizusu-mmrl-index/issues",
   "metadata": {
     "version": 1,
-    "timestamp": 1798618982.232522
+    "timestamp": 1798706656.147527
   },
   "modules": [
     {
@@ -95,7 +95,7 @@
           "size": 0
         }
       ],
-      "stars": 6,
+      "stars": 7,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -380,7 +380,7 @@
           "size": 0
         }
       ],
-      "stars": 23,
+      "stars": 24,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -476,7 +476,7 @@
           "size": 0
         }
       ],
-      "stars": 27,
+      "stars": 29,
       "license": "SEE LICENSE FILE",
       "arch": [
         "arm64-v8a"
@@ -632,7 +632,7 @@
           "size": 0
         }
       ],
-      "stars": 165,
+      "stars": 167,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -694,7 +694,7 @@
           "size": 0
         }
       ],
-      "stars": 1631,
+      "stars": 1633,
       "license": "WTFPL",
       "note": {
         "message": "已迁移至 bindhosts 组织（原 backslashxx/bindhosts）"
@@ -917,7 +917,7 @@
           "size": 0
         }
       ],
-      "stars": 36,
+      "stars": 39,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -948,7 +948,7 @@
           "size": 0
         }
       ],
-      "stars": 99,
+      "stars": 100,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -1111,6 +1111,37 @@
       "homepage": "https://github.com/qiqi66013-spec/ClickFloat"
     },
     {
+      "id": "cloud_rvc",
+      "name": "cloud-rvc",
+      "author": "TATVTAT",
+      "version": "v0.1.1",
+      "versionCode": 0,
+      "description": "​自建服务端的 RVC 实时变声 | 支持 Windows & Android (KernelSU/APatch)，云端直连，无需外置声卡或连接电脑",
+      "categories": [
+        "中文简介",
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/TATVTAT/cloud-rvc"
+      },
+      "versions": [
+        {
+          "timestamp": 1798645672.0,
+          "version": "v0.1.1",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/TATVTAT/cloud-rvc/releases/download/v0.1.1/cloud-rvc-kernelsu-v0.1.1.zip",
+          "size": 0
+        }
+      ],
+      "stars": 3,
+      "license": "GPL-3.0",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/TATVTAT/cloud-rvc"
+    },
+    {
       "id": "clouddrive2-fusefix",
       "name": "CloudDrive2 FUSE 挂载修复",
       "author": "Buger",
@@ -1261,7 +1292,7 @@
           "size": 0
         }
       ],
-      "stars": 61,
+      "stars": 62,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -1292,7 +1323,7 @@
           "size": 0
         }
       ],
-      "stars": 45,
+      "stars": 44,
       "license": "unknown",
       "arch": [
         "arm64-v8a"
@@ -1354,7 +1385,7 @@
           "size": 0
         }
       ],
-      "stars": 2887,
+      "stars": 2888,
       "license": "CC-BY-SA-4.0",
       "arch": [
         "arm64-v8a"
@@ -1385,7 +1416,7 @@
           "size": 0
         }
       ],
-      "stars": 25,
+      "stars": 32,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1478,7 +1509,7 @@
           "size": 0
         }
       ],
-      "stars": 983,
+      "stars": 987,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1540,7 +1571,7 @@
           "size": 0
         }
       ],
-      "stars": 294,
+      "stars": 293,
       "license": "AGPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1984,7 +2015,7 @@
           "size": 0
         }
       ],
-      "stars": 2,
+      "stars": 3,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -2241,7 +2272,7 @@
           "size": 0
         }
       ],
-      "stars": 0,
+      "stars": 1,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -2272,12 +2303,43 @@
           "size": 0
         }
       ],
-      "stars": 5,
+      "stars": 6,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
       ],
       "homepage": "https://github.com/zephyr7030/HarnessGeek"
+    },
+    {
+      "id": "hiby_m500_miku_mods_and_apps",
+      "name": "HiBy-M500-Miku-Mods-and-Apps",
+      "author": "KingTaooooo",
+      "version": "v1.1.0",
+      "versionCode": 0,
+      "description": "海贝 M500 播放器：Magisk 模块 + 自制 App + 自检工具链，初音未来主题定制",
+      "categories": [
+        "中文简介",
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/KingTaooooo/HiBy-M500-Miku-Mods-and-Apps"
+      },
+      "versions": [
+        {
+          "timestamp": 1798690956.0,
+          "version": "v1.1.0",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/KingTaooooo/HiBy-M500-Miku-Mods-and-Apps/releases/download/v1.1.0/M500-All-In-One-20261231-r2.zip",
+          "size": 0
+        }
+      ],
+      "stars": 2,
+      "license": "MIT",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/KingTaooooo/HiBy-M500-Miku-Mods-and-Apps"
     },
     {
       "id": "hma-uidfake",
@@ -2616,12 +2678,43 @@
           "size": 0
         }
       ],
-      "stars": 322,
+      "stars": 323,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
       ],
       "homepage": "https://github.com/ukriu/HyperUnlocked"
+    },
+    {
+      "id": "iphonecallposter",
+      "name": "iPhoneCallPoster",
+      "author": "AJNB66",
+      "version": "v2.12",
+      "versionCode": 0,
+      "description": "iPhone 来电海报 · LSPosed 模块源码（全屏联系人照片、日夜模式、单联系人特效）",
+      "categories": [
+        "中文简介",
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/AJNB66/iPhoneCallPoster"
+      },
+      "versions": [
+        {
+          "timestamp": 1798637348.0,
+          "version": "v2.12",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/AJNB66/iPhoneCallPoster/releases/download/v2.12/iPhoneCallPoster-v2.12-source.zip",
+          "size": 0
+        }
+      ],
+      "stars": 0,
+      "license": "GPL-3.0",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/AJNB66/iPhoneCallPoster"
     },
     {
       "id": "jd-cookie",
@@ -2712,7 +2805,7 @@
           "size": 0
         }
       ],
-      "stars": 1,
+      "stars": 2,
       "license": "SEE LICENSE FILE",
       "arch": [
         "arm64-v8a"
@@ -2898,7 +2991,7 @@
           "size": 0
         }
       ],
-      "stars": 11,
+      "stars": 12,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3022,7 +3115,7 @@
           "size": 0
         }
       ],
-      "stars": 0,
+      "stars": 3,
       "license": "SEE LICENSE FILE",
       "arch": [
         "arm64-v8a"
@@ -3146,7 +3239,7 @@
           "size": 0
         }
       ],
-      "stars": 8,
+      "stars": 10,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3177,7 +3270,7 @@
           "size": 0
         }
       ],
-      "stars": 22,
+      "stars": 23,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -3335,7 +3428,7 @@
           "size": 0
         }
       ],
-      "stars": 693,
+      "stars": 696,
       "license": "GPL-3.0",
       "note": {
         "message": "元模块由 MetaManager 统一管理，不直接安装为 Magisk/KernelSU 模块"
@@ -3400,7 +3493,7 @@
           "size": 0
         }
       ],
-      "stars": 261,
+      "stars": 262,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3493,7 +3586,7 @@
           "size": 0
         }
       ],
-      "stars": 32,
+      "stars": 33,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3555,7 +3648,7 @@
           "size": 0
         }
       ],
-      "stars": 60,
+      "stars": 61,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3586,7 +3679,7 @@
           "size": 0
         }
       ],
-      "stars": 60,
+      "stars": 61,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3741,7 +3834,7 @@
           "size": 0
         }
       ],
-      "stars": 2022,
+      "stars": 2024,
       "license": "GPL-3.0",
       "note": {
         "message": "元模块由 MetaManager 统一管理，不直接安装为 Magisk/KernelSU 模块"
@@ -3755,7 +3848,7 @@
       "id": "miappxspace_magisk",
       "name": "MiAppXSpace-Magisk",
       "author": "L0NE-6",
-      "version": "v1.3.3",
+      "version": "v1.3.4",
       "versionCode": 0,
       "description": "小米/澎湃 OS 系统级应用多开（libxposed API 102）· 最多 9 个分身 · 自定义分身名 · SDK 33-37（MIUI 14 / 澎湃 OS 1-4）",
       "categories": [
@@ -3768,10 +3861,10 @@
       },
       "versions": [
         {
-          "timestamp": 1798596195.0,
-          "version": "v1.3.3",
+          "timestamp": 1798682031.0,
+          "version": "v1.3.4",
           "versionCode": 0,
-          "zipUrl": "https://github.com/L0NE-6/MiAppXSpace-Magisk/releases/download/v1.3.3/MiAppXSpace-1.3.3.zip",
+          "zipUrl": "https://github.com/L0NE-6/MiAppXSpace-Magisk/releases/download/v1.3.4/MiAppXSpace-1.3.4.zip",
           "size": 0
         }
       ],
@@ -4311,7 +4404,7 @@
           "size": 0
         }
       ],
-      "stars": 7,
+      "stars": 6,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -4342,7 +4435,7 @@
           "size": 0
         }
       ],
-      "stars": 1628,
+      "stars": 1631,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -4624,7 +4717,7 @@
           "size": 0
         }
       ],
-      "stars": 145,
+      "stars": 147,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -4655,7 +4748,7 @@
           "size": 0
         }
       ],
-      "stars": 228,
+      "stars": 238,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -4782,7 +4875,7 @@
           "size": 0
         }
       ],
-      "stars": 11,
+      "stars": 12,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -4844,7 +4937,7 @@
           "size": 0
         }
       ],
-      "stars": 42,
+      "stars": 43,
       "license": "unknown",
       "arch": [
         "arm64-v8a"
@@ -4875,7 +4968,7 @@
           "size": 0
         }
       ],
-      "stars": 42,
+      "stars": 43,
       "license": "unknown",
       "arch": [
         "arm64-v8a"
@@ -4968,7 +5061,7 @@
           "size": 0
         }
       ],
-      "stars": 4843,
+      "stars": 4841,
       "license": "GPL-3.0",
       "note": {
         "message": "原 chiteroman/PlayIntegrityFork 随作者账号受限，改用活跃的 osm0sis fork"
@@ -5318,7 +5411,7 @@
           "size": 0
         }
       ],
-      "stars": 160,
+      "stars": 161,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -5411,7 +5504,7 @@
           "size": 0
         }
       ],
-      "stars": 51,
+      "stars": 52,
       "license": "SEE LICENSE FILE",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（NOASSERTION），使用需自行评估风险"
@@ -5510,7 +5603,7 @@
           "size": 0
         }
       ],
-      "stars": 62,
+      "stars": 64,
       "license": "MIT",
       "note": {
         "message": "开源 MIT，兼容 Magisk / KernelSU / APatch"
@@ -6083,7 +6176,7 @@
           "size": 0
         }
       ],
-      "stars": 49,
+      "stars": 50,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -6402,7 +6495,7 @@
           "size": 0
         }
       ],
-      "stars": 369,
+      "stars": 371,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -6433,7 +6526,7 @@
           "size": 0
         }
       ],
-      "stars": 86,
+      "stars": 85,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -6619,7 +6712,7 @@
           "size": 0
         }
       ],
-      "stars": 6586,
+      "stars": 6588,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -6743,7 +6836,7 @@
           "size": 0
         }
       ],
-      "stars": 18,
+      "stars": 17,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -6938,6 +7031,37 @@
       "homepage": "https://github.com/2643189158/vivo-tws3pro-ksu"
     },
     {
+      "id": "vivo_v2337_chargeboost",
+      "name": "vivo_v2337_chargeboost",
+      "author": "GanFanXiang",
+      "version": "v1.3.1",
+      "versionCode": 0,
+      "description": "FuXiang 二改ExtremeGT · vivo X Fold3 Pro (V2337A) 快充与性能去温控 KernelSU 模块 · WebUI 手动/自动档位、游戏旁路供电、可调充电安全兜底、刷入即启用的性能去温控",
+      "categories": [
+        "中文简介",
+        "性能"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/GanFanXiang/vivo_v2337_chargeboost"
+      },
+      "versions": [
+        {
+          "timestamp": 1798700197.0,
+          "version": "v1.3.1",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/GanFanXiang/vivo_v2337_chargeboost/releases/download/v1.3.1/vivo_v2337_chargeboost-131-v1.3.1.zip",
+          "size": 0
+        }
+      ],
+      "stars": 0,
+      "license": "GPL-3.0",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/GanFanXiang/vivo_v2337_chargeboost"
+    },
+    {
       "id": "vivo_xfold_frame_interpolation",
       "name": "vivo-xfold-frame-interpolation",
       "author": "Zircon10086",
@@ -6972,7 +7096,7 @@
       "id": "vivonorestore",
       "name": "vivonorestore",
       "author": "MuFeng-Y",
-      "version": "v1.1",
+      "version": "v1.3",
       "versionCode": 0,
       "description": "KernelSU 模块 vivonorestore：阻止 vivo 的 VivoCoreAppsGuard 在开机时恢复已卸载的核心系统应用；带 WebUI 配置页。由 AI 生成。",
       "categories": [
@@ -6985,10 +7109,10 @@
       },
       "versions": [
         {
-          "timestamp": 1797980057.0,
-          "version": "v1.1",
+          "timestamp": 1798638866.0,
+          "version": "v1.3",
           "versionCode": 0,
-          "zipUrl": "https://github.com/MuFeng-Y/vivonorestore/releases/download/v1.1/vivonorestore-v1.1.zip",
+          "zipUrl": "https://github.com/MuFeng-Y/vivonorestore/releases/download/v1.3/vivonorestore-v1.3.zip",
           "size": 0
         }
       ],
@@ -7181,7 +7305,7 @@
           "size": 0
         }
       ],
-      "stars": 34,
+      "stars": 35,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -7689,7 +7813,7 @@
           "size": 0
         }
       ],
-      "stars": 2724,
+      "stars": 2726,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -7720,7 +7844,7 @@
           "size": 0
         }
       ],
-      "stars": 13719,
+      "stars": 13724,
       "license": "GPL-3.0",
       "note": {
         "message": "KernelSU/APatch 分支（活跃维护），对应手机模块 zygisk_lsposed"
@@ -7785,7 +7909,7 @@
           "size": 0
         }
       ],
-      "stars": 1087,
+      "stars": 1089,
       "license": "GPL-3.0",
       "note": {
         "message": "官方仓库已迁至 LSPosed 组织（原 Dr-TSNG/ZygiskNext）"
