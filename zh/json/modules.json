@@ -1,12 +1,12 @@
 {
   "id": "shizusu-mmrl-zh",
   "name": "ShizuSU 中文专区",
-  "description": "只显示带中文简介的 251 条记录，已收录在完整仓库中。数据来源 ShizuSU-Modules。请核对机型与框架要求。",
+  "description": "只显示带中文简介的 252 条记录，已收录在完整仓库中。数据来源 ShizuSU-Modules。请核对机型与框架要求。",
   "website": "https://github.com/hasu6969/shizusu-mmrl-index",
   "support": "https://github.com/hasu6969/shizusu-mmrl-index/issues",
   "metadata": {
     "version": 1,
-    "timestamp": 1798706656.147527
+    "timestamp": 1798793464.057594
   },
   "modules": [
     {
@@ -39,6 +39,37 @@
         "arm64-v8a"
       ],
       "homepage": "https://github.com/bbbomb0/A2HHook"
+    },
+    {
+      "id": "aaaa_unblock",
+      "name": "aaaa-unblock",
+      "author": "tomatomd",
+      "version": "v1.0.1",
+      "versionCode": 0,
+      "description": "KernelSU/Magisk 模块：解除 ColorOS 对 AAAA(IPv6) DNS 查询的内核级 REJECT 拦截，让纯 IPv6 域名与域名型 WireGuard Endpoint 恢复可用",
+      "categories": [
+        "中文简介",
+        "工具"
+      ],
+      "track": {
+        "type": "ONLINE_ZIP",
+        "source": "https://github.com/tomatomd/aaaa-unblock"
+      },
+      "versions": [
+        {
+          "timestamp": 1798724138.0,
+          "version": "v1.0.1",
+          "versionCode": 0,
+          "zipUrl": "https://github.com/tomatomd/aaaa-unblock/releases/download/v1.0.1/aaaa-unblock-v1.0.1.zip",
+          "size": 0
+        }
+      ],
+      "stars": 0,
+      "license": "SEE LICENSE FILE",
+      "arch": [
+        "arm64-v8a"
+      ],
+      "homepage": "https://github.com/tomatomd/aaaa-unblock"
     },
     {
       "id": "acc_keeper",
@@ -95,7 +126,7 @@
           "size": 0
         }
       ],
-      "stars": 7,
+      "stars": 8,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -157,7 +188,7 @@
           "size": 0
         }
       ],
-      "stars": 74,
+      "stars": 76,
       "license": "SEE LICENSE FILE",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（NOASSERTION），使用需自行评估风险"
@@ -191,7 +222,7 @@
           "size": 0
         }
       ],
-      "stars": 41,
+      "stars": 42,
       "license": "unknown",
       "arch": [
         "arm64-v8a"
@@ -394,7 +425,7 @@
       "id": "appvolume_monopan",
       "name": "AppVolume-Monopan",
       "author": "EOOK-ZORE",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "versionCode": 0,
       "description": "面向 Android 的自定义单声道合并 AudioEffect（Magisk 模块）",
       "categories": [
@@ -407,10 +438,10 @@
       },
       "versions": [
         {
-          "timestamp": 1797331599.0,
-          "version": "v1.0.0",
+          "timestamp": 1798718944.0,
+          "version": "v1.1.0",
           "versionCode": 0,
-          "zipUrl": "https://github.com/EOOK-ZORE/AppVolume-Monopan/releases/download/v1.0.0/MonoPanEffect-1.0.0.zip",
+          "zipUrl": "https://github.com/EOOK-ZORE/AppVolume-Monopan/releases/download/v1.1.0/MonoPanEffect-1.1.0.zip",
           "size": 0
         }
       ],
@@ -632,7 +663,7 @@
           "size": 0
         }
       ],
-      "stars": 167,
+      "stars": 169,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -694,7 +725,7 @@
           "size": 0
         }
       ],
-      "stars": 1633,
+      "stars": 1635,
       "license": "WTFPL",
       "note": {
         "message": "已迁移至 bindhosts 组织（原 backslashxx/bindhosts）"
@@ -948,7 +979,7 @@
           "size": 0
         }
       ],
-      "stars": 100,
+      "stars": 101,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -1292,7 +1323,7 @@
           "size": 0
         }
       ],
-      "stars": 62,
+      "stars": 63,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -1385,7 +1416,7 @@
           "size": 0
         }
       ],
-      "stars": 2888,
+      "stars": 2887,
       "license": "CC-BY-SA-4.0",
       "arch": [
         "arm64-v8a"
@@ -1416,7 +1447,7 @@
           "size": 0
         }
       ],
-      "stars": 32,
+      "stars": 38,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1509,7 +1540,7 @@
           "size": 0
         }
       ],
-      "stars": 987,
+      "stars": 988,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1774,7 +1805,7 @@
       "id": "dsha_keepalive",
       "name": "dsha-keepalive",
       "author": "katiusu",
-      "version": "v3.3.0",
+      "version": "v4.0.0",
       "versionCode": 0,
       "description": "KernelSU 保活模块：让 DSH Android 客户端与它的 PRoot 容器不被厂商后台回收（LMK 免疫 / phantom 解除 / 前台服务 / Doze 豁免 / WebUI）",
       "categories": [
@@ -1787,10 +1818,10 @@
       },
       "versions": [
         {
-          "timestamp": 1793465865.0,
-          "version": "v3.3.0",
+          "timestamp": 1798721399.0,
+          "version": "v4.0.0",
           "versionCode": 0,
-          "zipUrl": "https://github.com/katiusu/dsha-keepalive/releases/download/v3.3.0/dsha-keepalive-v3.3.0.zip",
+          "zipUrl": "https://github.com/katiusu/dsha-keepalive/releases/download/v4.0.0/dsha-keepalive-v4.0.0.zip",
           "size": 0
         }
       ],
@@ -2314,7 +2345,7 @@
       "id": "hiby_m500_miku_mods_and_apps",
       "name": "HiBy-M500-Miku-Mods-and-Apps",
       "author": "KingTaooooo",
-      "version": "v1.1.0",
+      "version": "v1.1.2",
       "versionCode": 0,
       "description": "海贝 M500 播放器：Magisk 模块 + 自制 App + 自检工具链，初音未来主题定制",
       "categories": [
@@ -2327,10 +2358,10 @@
       },
       "versions": [
         {
-          "timestamp": 1798690956.0,
-          "version": "v1.1.0",
+          "timestamp": 1798719684.0,
+          "version": "v1.1.2",
           "versionCode": 0,
-          "zipUrl": "https://github.com/KingTaooooo/HiBy-M500-Miku-Mods-and-Apps/releases/download/v1.1.0/M500-All-In-One-20261231-r2.zip",
+          "zipUrl": "https://github.com/KingTaooooo/HiBy-M500-Miku-Mods-and-Apps/releases/download/v1.1.2/M500-All-In-One-20261231-r4.zip",
           "size": 0
         }
       ],
@@ -2678,7 +2709,7 @@
           "size": 0
         }
       ],
-      "stars": 323,
+      "stars": 324,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -3493,7 +3524,7 @@
           "size": 0
         }
       ],
-      "stars": 262,
+      "stars": 261,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3524,7 +3555,7 @@
           "size": 0
         }
       ],
-      "stars": 176,
+      "stars": 177,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3555,7 +3586,7 @@
           "size": 0
         }
       ],
-      "stars": 208,
+      "stars": 209,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -3834,7 +3865,7 @@
           "size": 0
         }
       ],
-      "stars": 2024,
+      "stars": 2029,
       "license": "GPL-3.0",
       "note": {
         "message": "元模块由 MetaManager 统一管理，不直接安装为 Magisk/KernelSU 模块"
@@ -3868,7 +3899,7 @@
           "size": 0
         }
       ],
-      "stars": 3,
+      "stars": 4,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -4373,7 +4404,7 @@
           "size": 0
         }
       ],
-      "stars": 25,
+      "stars": 24,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -4435,7 +4466,7 @@
           "size": 0
         }
       ],
-      "stars": 1631,
+      "stars": 1634,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -4466,7 +4497,7 @@
           "size": 0
         }
       ],
-      "stars": 6,
+      "stars": 7,
       "license": "unknown",
       "note": {
         "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
@@ -4717,7 +4748,7 @@
           "size": 0
         }
       ],
-      "stars": 147,
+      "stars": 149,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -4748,7 +4779,7 @@
           "size": 0
         }
       ],
-      "stars": 238,
+      "stars": 246,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -5061,7 +5092,7 @@
           "size": 0
         }
       ],
-      "stars": 4841,
+      "stars": 4842,
       "license": "GPL-3.0",
       "note": {
         "message": "原 chiteroman/PlayIntegrityFork 随作者账号受限，改用活跃的 osm0sis fork"
@@ -5473,7 +5504,7 @@
           "size": 0
         }
       ],
-      "stars": 40,
+      "stars": 41,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -6176,7 +6207,7 @@
           "size": 0
         }
       ],
-      "stars": 50,
+      "stars": 51,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -6368,7 +6399,7 @@
           "size": 0
         }
       ],
-      "stars": 60,
+      "stars": 61,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -6495,7 +6526,7 @@
           "size": 0
         }
       ],
-      "stars": 371,
+      "stars": 373,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -6712,7 +6743,7 @@
           "size": 0
         }
       ],
-      "stars": 6588,
+      "stars": 6589,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -6774,7 +6805,7 @@
           "size": 0
         }
       ],
-      "stars": 22,
+      "stars": 24,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -7034,7 +7065,7 @@
       "id": "vivo_v2337_chargeboost",
       "name": "vivo_v2337_chargeboost",
       "author": "GanFanXiang",
-      "version": "v1.3.1",
+      "version": "v1.4.1",
       "versionCode": 0,
       "description": "FuXiang 二改ExtremeGT · vivo X Fold3 Pro (V2337A) 快充与性能去温控 KernelSU 模块 · WebUI 手动/自动档位、游戏旁路供电、可调充电安全兜底、刷入即启用的性能去温控",
       "categories": [
@@ -7047,14 +7078,14 @@
       },
       "versions": [
         {
-          "timestamp": 1798700197.0,
-          "version": "v1.3.1",
+          "timestamp": 1798710487.0,
+          "version": "v1.4.1",
           "versionCode": 0,
-          "zipUrl": "https://github.com/GanFanXiang/vivo_v2337_chargeboost/releases/download/v1.3.1/vivo_v2337_chargeboost-131-v1.3.1.zip",
+          "zipUrl": "https://github.com/GanFanXiang/vivo_v2337_chargeboost/releases/download/v1.4.1/vivo_v2337_chargeboost-141-v1.4.1.zip",
           "size": 0
         }
       ],
-      "stars": 0,
+      "stars": 1,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -7813,7 +7844,7 @@
           "size": 0
         }
       ],
-      "stars": 2726,
+      "stars": 2727,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -7844,7 +7875,7 @@
           "size": 0
         }
       ],
-      "stars": 13724,
+      "stars": 13732,
       "license": "GPL-3.0",
       "note": {
         "message": "KernelSU/APatch 分支（活跃维护），对应手机模块 zygisk_lsposed"
@@ -7909,7 +7940,7 @@
           "size": 0
         }
       ],
-      "stars": 1089,
+      "stars": 1092,
       "license": "GPL-3.0",
       "note": {
         "message": "官方仓库已迁至 LSPosed 组织（原 Dr-TSNG/ZygiskNext）"
