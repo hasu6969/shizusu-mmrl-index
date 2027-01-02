@@ -1,12 +1,12 @@
 {
   "id": "shizusu-mmrl-zh",
   "name": "ShizuSU 中文专区",
-  "description": "只显示带中文简介的 252 条记录，已收录在完整仓库中。数据来源 ShizuSU-Modules。请核对机型与框架要求。",
+  "description": "只显示带中文简介的 250 条记录，已收录在完整仓库中。数据来源 ShizuSU-Modules。请核对机型与框架要求。",
   "website": "https://github.com/hasu6969/shizusu-mmrl-index",
   "support": "https://github.com/hasu6969/shizusu-mmrl-index/issues",
   "metadata": {
     "version": 1,
-    "timestamp": 1798793464.057594
+    "timestamp": 1798878272.985823
   },
   "modules": [
     {
@@ -126,7 +126,7 @@
           "size": 0
         }
       ],
-      "stars": 8,
+      "stars": 9,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -663,7 +663,7 @@
           "size": 0
         }
       ],
-      "stars": 169,
+      "stars": 173,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -725,7 +725,7 @@
           "size": 0
         }
       ],
-      "stars": 1635,
+      "stars": 1637,
       "license": "WTFPL",
       "note": {
         "message": "已迁移至 bindhosts 组织（原 backslashxx/bindhosts）"
@@ -948,7 +948,7 @@
           "size": 0
         }
       ],
-      "stars": 39,
+      "stars": 40,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -979,7 +979,7 @@
           "size": 0
         }
       ],
-      "stars": 101,
+      "stars": 102,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -1447,7 +1447,7 @@
           "size": 0
         }
       ],
-      "stars": 38,
+      "stars": 43,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1540,7 +1540,7 @@
           "size": 0
         }
       ],
-      "stars": 988,
+      "stars": 989,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -1699,7 +1699,7 @@
         }
       ],
       "stars": 2,
-      "license": "MIT",
+      "license": "AGPL-3.0",
       "arch": [
         "arm64-v8a"
       ],
@@ -2215,40 +2215,6 @@
       "homepage": "https://github.com/Zgt00086/Gemini-Aggregator"
     },
     {
-      "id": "ghost-cleaner",
-      "name": "Ghost-Cleaner-",
-      "author": "SevenBlack777",
-      "version": "4.2",
-      "versionCode": 0,
-      "description": "基于原生 Shell 脚本构建的极致轻量化后台清理模组。 ​多线程并发：采用 & 后台并发逻辑，海量文件秒级删除，效率提升 10 倍。 ​零功耗驻留：内核级休眠机制，非清理时间不占用任何 CPU 资源。 ​可视化管理：深度适配 KernelSU 与 MMRL WebUI，支持无限添加/删除规则，实时日志反馈。 ​稳定可靠：v3.6 引入全链路 Base64 加密读写，彻底解决特殊字符导致的规则丢失问题。",
-      "categories": [
-        "中文简介",
-        "工具"
-      ],
-      "track": {
-        "type": "ONLINE_ZIP",
-        "source": "https://github.com/SevenBlack777/Ghost-Cleaner-"
-      },
-      "versions": [
-        {
-          "timestamp": 1765091393.0,
-          "version": "4.2",
-          "versionCode": 0,
-          "zipUrl": "https://github.com/SevenBlack777/Ghost-Cleaner-/releases/download/4.2/GhostCleanerv4.2.zip",
-          "size": 0
-        }
-      ],
-      "stars": 5,
-      "license": "unknown",
-      "note": {
-        "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
-      },
-      "arch": [
-        "arm64-v8a"
-      ],
-      "homepage": "https://github.com/SevenBlack777/Ghost-Cleaner-"
-    },
-    {
       "id": "groupguard_android",
       "name": "groupguard-android",
       "author": "zhangdunlong",
@@ -2709,7 +2675,7 @@
           "size": 0
         }
       ],
-      "stars": 324,
+      "stars": 328,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -3022,7 +2988,7 @@
           "size": 0
         }
       ],
-      "stars": 12,
+      "stars": 14,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3270,7 +3236,7 @@
           "size": 0
         }
       ],
-      "stars": 10,
+      "stars": 12,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3332,7 +3298,7 @@
           "size": 0
         }
       ],
-      "stars": 2,
+      "stars": 3,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3459,7 +3425,7 @@
           "size": 0
         }
       ],
-      "stars": 696,
+      "stars": 699,
       "license": "GPL-3.0",
       "note": {
         "message": "元模块由 MetaManager 统一管理，不直接安装为 Magisk/KernelSU 模块"
@@ -3555,7 +3521,7 @@
           "size": 0
         }
       ],
-      "stars": 177,
+      "stars": 179,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3617,7 +3583,7 @@
           "size": 0
         }
       ],
-      "stars": 33,
+      "stars": 35,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3679,7 +3645,7 @@
           "size": 0
         }
       ],
-      "stars": 61,
+      "stars": 63,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3710,7 +3676,7 @@
           "size": 0
         }
       ],
-      "stars": 61,
+      "stars": 63,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -3865,7 +3831,7 @@
           "size": 0
         }
       ],
-      "stars": 2029,
+      "stars": 2031,
       "license": "GPL-3.0",
       "note": {
         "message": "元模块由 MetaManager 统一管理，不直接安装为 Magisk/KernelSU 模块"
@@ -3899,7 +3865,7 @@
           "size": 0
         }
       ],
-      "stars": 4,
+      "stars": 5,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -4218,7 +4184,7 @@
           "size": 0
         }
       ],
-      "stars": 0,
+      "stars": 1,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -4280,7 +4246,7 @@
           "size": 0
         }
       ],
-      "stars": 1,
+      "stars": 2,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -4311,7 +4277,7 @@
           "size": 0
         }
       ],
-      "stars": 2066,
+      "stars": 2067,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -4466,7 +4432,7 @@
           "size": 0
         }
       ],
-      "stars": 1634,
+      "stars": 1637,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -4748,7 +4714,7 @@
           "size": 0
         }
       ],
-      "stars": 149,
+      "stars": 154,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -4779,7 +4745,7 @@
           "size": 0
         }
       ],
-      "stars": 246,
+      "stars": 258,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -4906,7 +4872,7 @@
           "size": 0
         }
       ],
-      "stars": 12,
+      "stars": 13,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -5092,7 +5058,7 @@
           "size": 0
         }
       ],
-      "stars": 4842,
+      "stars": 4843,
       "license": "GPL-3.0",
       "note": {
         "message": "原 chiteroman/PlayIntegrityFork 随作者账号受限，改用活跃的 osm0sis fork"
@@ -6207,7 +6173,7 @@
           "size": 0
         }
       ],
-      "stars": 51,
+      "stars": 52,
       "license": "Apache-2.0",
       "arch": [
         "arm64-v8a"
@@ -6238,7 +6204,7 @@
           "size": 0
         }
       ],
-      "stars": 240,
+      "stars": 241,
       "license": "GPL-2.0",
       "arch": [
         "arm64-v8a"
@@ -6526,7 +6492,7 @@
           "size": 0
         }
       ],
-      "stars": 373,
+      "stars": 374,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -6805,7 +6771,7 @@
           "size": 0
         }
       ],
-      "stars": 24,
+      "stars": 23,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -7248,40 +7214,6 @@
       "homepage": "https://github.com/jinyuzerothree-collab/WatchZero-GW7"
     },
     {
-      "id": "wechat-livephoto-unlock",
-      "name": "wechat-livephoto-unlock",
-      "author": "lyg1106-cell",
-      "version": "v2.1.1",
-      "versionCode": 0,
-      "description": "微信实况照片解锁模块：让非白名单机型完整支持 Live Photo 实况图（LSPosed + Zygisk 双版本）",
-      "categories": [
-        "中文简介",
-        "工具"
-      ],
-      "track": {
-        "type": "ONLINE_ZIP",
-        "source": "https://github.com/lyg1106-cell/wechat-livephoto-unlock"
-      },
-      "versions": [
-        {
-          "timestamp": 1791527574.0,
-          "version": "v2.1.1",
-          "versionCode": 0,
-          "zipUrl": "https://github.com/lyg1106-cell/wechat-livephoto-unlock/releases/download/v2.1.1/LivePhotoUnlock-Zygisk-v2.1.1.zip",
-          "size": 0
-        }
-      ],
-      "stars": 10,
-      "license": "unknown",
-      "note": {
-        "message": "管理员背书收录：上游许可证未声明或不明确（未声明），使用需自行评估风险"
-      },
-      "arch": [
-        "arm64-v8a"
-      ],
-      "homepage": "https://github.com/lyg1106-cell/wechat-livephoto-unlock"
-    },
-    {
       "id": "wechat_push_keeper",
       "name": "wechat_push_keeper",
       "author": "Sillybomo",
@@ -7336,7 +7268,7 @@
           "size": 0
         }
       ],
-      "stars": 35,
+      "stars": 36,
       "license": "GPL-3.0",
       "arch": [
         "arm64-v8a"
@@ -7844,7 +7776,7 @@
           "size": 0
         }
       ],
-      "stars": 2727,
+      "stars": 2729,
       "license": "MIT",
       "arch": [
         "arm64-v8a"
@@ -7875,7 +7807,7 @@
           "size": 0
         }
       ],
-      "stars": 13732,
+      "stars": 13739,
       "license": "GPL-3.0",
       "note": {
         "message": "KernelSU/APatch 分支（活跃维护），对应手机模块 zygisk_lsposed"
@@ -7940,7 +7872,7 @@
           "size": 0
         }
       ],
-      "stars": 1092,
+      "stars": 1094,
       "license": "GPL-3.0",
       "note": {
         "message": "官方仓库已迁至 LSPosed 组织（原 Dr-TSNG/ZygiskNext）"
